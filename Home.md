@@ -10,8 +10,8 @@ During the whole development and before any release, the web-application must va
 ## Project advancement 
 - [X] Project general idea approval
 - [X] Project analysis
-- [ ] Choice of technologies
-- [ ] Backend prototype
+- [X] Choice of technologies
+- [X] Backend prototype
 - [ ] Frontend prototype
 - [ ] API 
 - [ ] Testing
