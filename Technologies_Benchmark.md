@@ -1,6 +1,6 @@
 # Technologies Benchmark
 
-##What strategie for the web app?
+## What strategie for the web app?
 Throughout our courses of web development, we've seen three ways of thinking the architecture of a web application : 
 * Using a thin-client (the load of calculation is on the server side (also known as fat-server)).
 * Using a fat-client (the calculation is on the client-side (also known as thin-server)).
@@ -10,7 +10,7 @@ We've consulted each other to see wich solution seemed to suit best the constrai
 
 Source : http://blog.fhblackinc.com/thin-clients-vs-fat-clients-explained?fbclid=IwAR3sdQIPkTBYxu_CarbF9Yj12Bs8S6mGqT60KNnCcqq5rYXG3QIzgGzIwB4
 
-##Wich programmation language for back-end ? 
+## Wich programmation language for back-end ? 
 
 There were a lot of programming languages that were able to do the job for our web application, however we decided to go with Python, why?
 
@@ -18,14 +18,14 @@ The principal reason is that we've seen throughout our research that Python was 
 
 Source : https://programmation.developpez.com/actu/276292/Meilleurs-langages-en-2019-selon-l-IEEE-Python-leader-pour-la-troisieme-annee-consecutive-il-s-impose-dans-tous-les-domaines-dans-lesquels-il-est-utilise-du-developpement-web-a-l-embarque/
 
-##Wich framework and why? 
+## Wich framework and why? 
 
 Finding a « benchmark » that takes into account all the frameworks and compare them on a large scale, taking into account pro's and con's, would have been a difficult task and not really helpfull in the end. So we decided at first, to ask our contacts that work on IT field to see what were they using and what their preference were and also to do some tutorials on OpenClassrooms to see what suited the best. That permitted us to see the advantages and disadvantages of some frameworks like Django, TurboGears or Flask. 
 Then, we've decided to go for one of the framework that were proposed on the workshop we had : Flask or Django. Finaly, the decision was made to use Django since we didn't have a problem of using it even if it's an heavier framework comparing to Flask. Furthermore, Django posses a lot of documentation and since it's been presented in our workshops, we can ask our teachers if their is any questions. Beside, it's not that difficult to learn.
 
 One of the criteria choosen by our team is the fact that Django is one of the most used framework on the web development field in a lot of actual big companies. The oportunities to develop the application beyond the courses are open and numerous, but as said previously, the documentation is easily accessible and the community behind Django is solid enough to bring us support and feedback if difficulties are encountered. Furthermore, Django use an architecture that is well-known by our group : the MVC structure. This aspect impose us and will impose us to have a certain rigour and to structure our way of coding. Moreover, the fact that big companies have enthrusted Django for their applications, ensure us to have made the right choice.
 
-#####To resume :
+##### To resume :
 
 | PRO'S (+) | CON'S (-) |
 | --------- | --------- |
@@ -38,11 +38,11 @@ Sources :
 
 Link of the tutorial : https://openclassrooms.com/fr/courses/4425076-decouvrez-le-framework-django
 
-##Wich database management system and why?
+## Wich database management system and why?
 
 The technology choosen for the database is PostgreSQL for many reason mentionned below. But the principal one is certainly the fact that all of the group members like to work with it and it motivate us to put as much effort as possible to make a functionnal and complete project. An other aspect was the fact that we had less difficulties to work with Django on PostgreSQL comparing to the problems encountered when working on MySQL.
 
-#####To resume :
+##### To resume :
 
 | PRO'S | CON'S |
 | ----- | ----- |
@@ -53,13 +53,13 @@ Sources :
 •	https://www.keycdn.com/blog/popular-databases
 •	https://hackr.io/blog/postgresql-vs-mysql
 
-##Wich front-end framework?
+## Wich front-end framework?
 
 To choose the right framework for the front-end side we decided to, at first, attempt to the workshop that were given on 3 framework : react, vue and angular. Our first choice was to work with angular since it impose a strict architecture (with components,...). But since we already had a back-end that work with an architecture, we decided to go for a lighter and smoother framework. Our test led us to choose React. But before being sure it was the right choice, we've searched on internet and found some informations that were conforting us that it was the framework of our need. 
 
 The main purpose of React is to be fast, scalable and simple. In also used the MVC architecture so it's again an architecture that we know and wich we're familiar with. Furthermore, the framework is easy to learn and use components to make less redudant programmation.
 
-#####To resume : 
+##### To resume : 
 
 | PRO'S | CON'S |
 | ----- | ----- |
@@ -69,11 +69,11 @@ Sources :
 * https://aglowiditsolutions.com/blog/pros-and-cons-of-reactjs/?fbclid=IwAR0Uski6lar6ARnwQHoS_l_o2ZSLu4uWSlU1iyKWOHTrNIyZio6H9V-EH1c
 * https://xbsoftware.com/blog/price-of-popularity-pros-and-cons-of-reactjs-and-react-native/?fbclid=IwAR03nd6kNqb5x0ZlQBbxSm8KfNh_msuKXADQXA4qmYWB4Raf1ULBxTHquU4
 
-##Wich css framework?
+## Wich css framework?
 
 We've choosen to work with Bootstrap since it was partially known by all of us and since it is considered to be one of the main framework in term of utilisation. We didn't have much to compare with so Bootstrap seemed to be the one we needed. 
 
-#####To resume :
+##### To resume :
 
 | PRO'S | CON'S |
 | ----- | ----- |
