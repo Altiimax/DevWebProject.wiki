@@ -1,4 +1,4 @@
-#Technologies Benchmark
+# Technologies Benchmark
 
 ##What strategie for the web app?
 Throughout our courses of web development, we've seen three ways of thinking the architecture of a web application : 
