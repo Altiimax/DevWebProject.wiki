@@ -60,9 +60,13 @@ The web-application is also coherent with the times we live in, where over-consu
 #### Main User stories:
 
 1.Create an account : the user has to be able to create an account easily. In that purpose : In the top right corner a 'Register Now' button have to be added. When clicking on that button, the application has to open a new page with a formular to fill. The formular has to contain text fields usefull for the registration (as forename, surename, e-mail address, localisation, password, ...). When the formular is complete, the informations have to be sent to the database and registered there.
+
 2.Connect to that account : the user has to be able to connect himself to his existing account easily. In that purpose : a button has to be added to sign-in. When clicked it has to open a box where the user can enter his e-mail address and his password. When done, the database has to keep the connection active until the user leave or disconnect. He has to have an acces to his personnal page where he can find all of his data.
+
 3.Adding tools : The user has to be able to add tools easily. In his profil page, the user has to have the option to add, remove or modify the tools he has. 
+
 4.Create and manage a group : The user has to be able to create a group and choose which kind of group he want (private or public). In that purpose : On the main page and *when connected*, the user has to be able to create a group and select what kind of group he want to create. When created he has to be able to manage his group. In that purpose, a button his added on the main page to manage group. When clicked, a new page with the informations of the group is loaded.
+
 5.Join a group : The user has to be able to join a group of his choice. In that purpose : on the main page and *when connected*, the user has to have the possibilty to join the group he want (with restriction of the area surronding his localisation and the possibility to have 2 that are out of his area).
 
 #####  User types:
