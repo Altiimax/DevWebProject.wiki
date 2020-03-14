@@ -74,8 +74,7 @@ The web-application is also coherent with the times we live in, where over-consu
    > This US is detailed at the end of this document. [go to detail](#V.3)
  
 #### Member (M)
-1. As a member you can log-in into your account to consult user-specific data.
-   > This US is detailed at the end of this document. [go to detail](#M.1)
+1. As a member you can sign-in into your account to consult user-specific data.
 2. As a member you can consult a list or a heat-map of all public groups to find a group  in your area.
 3. As a member you can ask to join a public group to be part of the said group.
 4. As a member you can accept or deny an invitation to join a public or private group. 
@@ -171,11 +170,14 @@ The web-application is also coherent with the times we live in, where over-consu
 
 * __I have to click on the confirm button__
   * If all fields are valid 
-    * The form should be parsed and a post request should be made to input all the data to the "Persons" table in the database. 
+    * The form should be recovered and a post request should be made to input all the data to the "Persons" table in the database. 
+    * The popup-window is closed. 
     * The new member should receive a confirmation email.
     * The new member (former visitor) is immediately logged-in and is redirected to the web-site homepage.
-
-* __At any time of the process, I can abort the sing-in by either clicking on the cancel button__
+  * else 
+    * /
+  
+* __At any time of the process, I can abort the sing-in by clicking on the cancel button__
   * All the fields are cleared 
   * Nothing is send to the database
   * The popup-window is closed 
@@ -183,9 +185,36 @@ The web-application is also coherent with the times we live in, where over-consu
 ![mokup](./img/Sign-Up%20mok.png)
 
 
-##### M.1 
-> _As a member you can log-in into your account to consult user-specific data._
-
-
 ##### M.5 
 > _As a member you can add tools to your toolbox to be able to share/rent them in a certain group (these tools are not visible to the public outside of a group)_
+
+* __As a member I can add a new tool to my toolbox by clicking on the "add new tool" button on the "my tools" page.__
+  * This operation brings up a popup with a from containing the following fields 
+    * Tool name : char(30) (required)
+    * Tool description : text (optional)
+    * Tool price : decimal(8,2) (required)
+    * 5 image place holders (Minimum 1 image required)
+
+* __I have to complete the from__
+  * The user can define a currency for the price. 
+  * The price must be between 0.00 and 999999,99 
+  * The user has 2 possibilities to add an image :
+    * drag and drop into the popup
+    * click on a "+" and search through it's system file-explorer
+
+* __I have to click on the confirm button__
+  * If all fields are valid 
+    1. The "Tool name" field, the "Tool description" field and the "Tool price" field  should be recovered from the form. The "Id_Person" (PK) of the current user should also be retrieved. All this data should be sent with a post request to the "Tools" table in the database. 
+    2. All the images should be send with a post request to the "ToolImages" table in the database and each of the Id's of those images should be retrieved in an array.
+    3. For each image, a post request should be made to add the "Id_Person" field of the current user and the "Id_ToolImage" field of the image to the "ToolsToolImage" table in the database. 
+    * The popup-window is closed 
+    * The new tool is visible in his tool-list on the "my-tools" page.
+  * else
+    * /
+
+* __At any time of the process, I can abort the process by clicking on the cancel button__
+  * All the fields are cleared 
+  * Nothing is send to the database
+  * The popup-window is closed 
+
+![mokup](./img/Add_tool_mok.png)
