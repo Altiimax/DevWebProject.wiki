@@ -57,40 +57,32 @@ The web-application is also coherent with the times we live in, where over-consu
 
 ## User stories
 
-#### Main User stories:
-
-1. Create an account : the user has to be able to create an account easily. In that purpose : In the top right corner a 'Register Now' button have to be added. When clicking on that button, the application has to open a new page with a formular to fill. The formular has to contain text fields usefull for the registration (as forename, surename, e-mail address, localisation, password, ...). When the formular is complete, the informations have to be sent to the database and registered there.
-
-2. Connect to that account : the user has to be able to connect himself to his existing account easily. In that purpose : a button has to be added to sign-in. When clicked it has to open a box where the user can enter his e-mail address and his password. When done, the database has to keep the connection active until the user leave or disconnect. He has to have an acces to his personnal page where he can find all of his data.
-
-3. Adding tools : The user has to be able to add tools easily. In his profil page, the user has to have the option to add, remove or modify the tools he has. 
-
-4. Create and manage a group : The user has to be able to create a group and choose which kind of group he want (private or public). In that purpose : On the main page and *when connected*, the user has to be able to create a group and select what kind of group he want to create. When created he has to be able to manage his group. In that purpose, a button his added on the main page to manage group. When clicked, a new page with the informations of the group is loaded.
-
-5. Join a group : The user has to be able to join a group of his choice. In that purpose : on the main page and *when connected*, the user has to have the possibilty to join the group he want (with restriction of the area surronding his localisation and the possibility to have 2 that are out of his area).
-
 #####  User types:
 
-* __Visitor__ : Person that doesn't have an account.
-* __Member__ : Person that has an account.
-* __GroupMember__ : Member that is part of one or multiple groups.
-  * __Lender__
-  * __Borrower__
-* __GroupAdmin__ : GroupMember that can manage the group. 
+* __Visitor__ (V) : Person that doesn't have an account.
+* __Member__ (M): Person that has an account.
+* __GroupMember__ (GM) : Member that is part of one or multiple groups.
+  * __Lender__ (GML)
+  * __Borrower__ (GMB)
+* __GroupAdmin__ (GA): GroupMember that can manage the group. 
 > admin website
 
-#### Visitor
+#### Visitor (V)
 1. As a visitor you can consult a list or a heat-map of all public groups to find a group in your area. 
 2. As a visitor you can consult a brief overview of a group to get more information about the available tools and amount of members in said group.
-3. As a visitor you can create an account to become member.
+3. As a visitor you can create an account to become member (sign-in).
+   > This US is detailed at the end of this document. [go to detail](#V.3)
  
-#### Member 
-1. As a member you can consult a list or a heat-map of all public groups to find a group  in your area.
-2. As a member you can ask to join a public group to be part of the said group.
-3. As a member you can accept or deny an invitation to join a public or private group. 
-4. As a member you can add tools to your toolbox to be able to share/rent them in a certain group (these tools are not visible to the public outside of a group)
+#### Member (M)
+1. As a member you can log-in into your account to consult user-specific data.
+   > This US is detailed at the end of this document. [go to detail](#M.1)
+2. As a member you can consult a list or a heat-map of all public groups to find a group  in your area.
+3. As a member you can ask to join a public group to be part of the said group.
+4. As a member you can accept or deny an invitation to join a public or private group. 
+5. As a member you can add tools to your toolbox to be able to share/rent them in a certain group (these tools are not visible to the public outside of a group)
+   > This US is detailed at the end of this document. [go to detail](#M.5)
 
-#### GroupMember 
+#### GroupMember (GM)
 1. As a groupMember you can do everything a Member can do.
 2. As a groupMember you can consult the groups you are in to have an overview of said groups.
 3. As a groupMember you can search for a specific tool inside a specific group or over all your groups to find someone near you who's renting/sharing it.
@@ -105,7 +97,7 @@ The web-application is also coherent with the times we live in, where over-consu
 7. As a groupMember you can create a new group (either public or private) to help increase the community and fullfil your needs.
 8. As a groupMember you can suggest a new groupMember to the GroupAdmin to help him populate the group with interested people. 
 
-##### Lender
+##### Lender (GML)
 > Is a GroupMember that lends a tool to a borrower.
 1. As a lender you can add one of your tools to a specific group and specify :
    1. the maximum duration of the lease 
@@ -113,7 +105,7 @@ The web-application is also coherent with the times we live in, where over-consu
    3. (the price/day) 
 2. As a lender you can rate/write a review on the Borrower to help others in the making of an opinion on a borrower. 
  
-##### Borrower 
+##### Borrower (GMB)
 > Is a GroupMember who lends a tool from a Lender. 
 1. As a borrower you can rate/write a review on:
    1. the tool's quality
@@ -121,7 +113,7 @@ The web-application is also coherent with the times we live in, where over-consu
    3. (the tools's price)
    4. the Lender
 
-#### GroupAdmin 
+#### GroupAdmin (GA)
 1. As a groupAdmin you can do everything a GroupMember can do.
 2. As a groupAdmin you can accept/deny join requests from Members/GroupMembers to wisely populate the group.
 3. As a groupAdmin you can accept/deny a GroupMember suggestion to wisely populate the group.
@@ -134,3 +126,65 @@ The web-application is also coherent with the times we live in, where over-consu
 #### Other specifications
 1. The website needs to be simple and clear 
 2. The website should not be polluted with companies, only private persons are allowed
+
+
+### Detailed User Stories 
+
+##### V.3 
+> _As a visitor you can create an account to become member (sign-in)._
+
+* __As a visitor I have to click on the sign-in button.__
+  * This operation brings up a popup with a from containing the following fields 
+    * last name : char(50) (required)
+    * first name : char(30) (required)
+    * alias : char(20) (optional)
+    * birthdate : date (required) 
+    * email adress : email (required)
+  
+* __I have to complete the from__
+  * If and when the "alias" field is being completed, a check should be started to :
+    * verify the uniqueness of the alias against all other aliases present in the "Persons" table in the database.
+      * if the alias is already taken : 
+        * text should be displayed in red
+        * a side-note should explain the raison 
+      * else
+        * /
+  * When the "birthdate" field is being completed, a check should be started to :
+    * verify that the user is at least 18 y/o.
+      * if the birthdate is not valid :
+        * text should be displayed in red
+        * a side-note should explain the raison 
+      * else
+        * /
+  * When the "email" field is being completed, a check should be started to :
+    * verify the validity of the email address
+    * verify the uniqueness of the email against all other emails present in the "Persons" table in the database. 
+      * if the email is not valid :
+        * text should be displayed in red
+        * a side-note should explain the raison 
+      * else
+        * /
+  * If a field passed all checks (required, uniqueness, validity)
+    * A green "V" icon should be placed next to the field.
+  
+  > a check should be started at each input of the user (except on birthdate)
+
+* __I have to click on the confirm button__
+  * If all fields are valid 
+    * The form should be parsed and a post request should be made to input all the data to the "Persons" table in the database. 
+    * The new member should receive a confirmation email.
+    * The new member (former visitor) is immediately logged-in and is redirected to the web-site homepage.
+
+* __At any time of the process, I can abort the sing-in by either clicking on the cancel button__
+  * All the fields are cleared 
+  * Nothing is send to the database
+  * The popup-window is closed 
+
+
+
+##### M.1 
+> _As a member you can log-in into your account to consult user-specific data._
+
+
+##### M.5 
+> _As a member you can add tools to your toolbox to be able to share/rent them in a certain group (these tools are not visible to the public outside of a group)_
