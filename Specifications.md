@@ -70,7 +70,7 @@ The web-application is also coherent with the times we live in, where over-consu
 #### Visitor (V)
 1. As a visitor you can consult a list or a heat-map of all public groups to find a group in your area. 
 2. As a visitor you can consult a brief overview of a group to get more information about the available tools and amount of members in said group.
-3. As a visitor you can create an account to become member (sign-in).
+3. As a visitor you can create an account to become member (sign-up).
    > This US is detailed at the end of this document. [go to detail](#V.3)
  
 #### Member (M)
@@ -131,9 +131,9 @@ The web-application is also coherent with the times we live in, where over-consu
 ### Detailed User Stories 
 
 ##### V.3 
-> _As a visitor you can create an account to become member (sign-in)._
+> _As a visitor you can create an account to become member (sign-up)._
 
-* __As a visitor I have to click on the sign-in button.__
+* __As a visitor I have to click on the sign-up button.__
   * This operation brings up a popup with a from containing the following fields 
     * last name : char(50) (required)
     * first name : char(30) (required)
@@ -180,6 +180,7 @@ The web-application is also coherent with the times we live in, where over-consu
   * Nothing is send to the database
   * The popup-window is closed 
 
+![mokup](./img/Sign-Up%20mok.png)
 
 
 ##### M.1 
