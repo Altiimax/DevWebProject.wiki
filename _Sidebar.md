@@ -2,3 +2,4 @@
 * [Specifications](https://github.com/Altiimax/DevWebProject/wiki/Specifications)
 * [Links & refs](https://github.com/Altiimax/DevWebProject/wiki/Links&references)
 * [Benchmark_Tech](https://github.com/Altiimax/DevWebProject/wiki/Technologies_Benchmark)
+* [API](https://documenter.getpostman.com/view/10766769/SzS7Rmiy?version=latest#c0580a28-18f6-4d29-a045-0decf58798a1)

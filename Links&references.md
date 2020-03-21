@@ -1,12 +1,17 @@
 # Links & references
 
-### Links used for tutorials :
+### Tutorials
  
 - Django - Auto-register app models : https://stackoverflow.com/questions/9443863/register-every-table-class-from-an-app-in-the-django-admin-page
 - Django - rest API : https://medium.com/@BennettGarner/build-your-first-rest-api-with-django-rest-framework-e394e39a482c
 - Django - rest framework : https://www.django-rest-framework.org
   
-### Links used for the benchmark : 
+### References 
+
+- Django - add paramaeters to get requests : https://stackoverflow.com/questions/48299466/django-rest-framework-passing-parameters-with-get-request-classed-based-views
+
+
+### Benchmark 
 
 ##### What strategie for the web app?
 * http://blog.fhblackinc.com/thin-clients-vs-fat-clients-explained?fbclid=IwAR3sdQIPkTBYxu_CarbF9Yj12Bs8S6mGqT60KNnCcqq5rYXG3QIzgGzIwB4
