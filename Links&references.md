@@ -9,6 +9,7 @@
 ### References 
 
 - Django - add paramaeters to get requests : https://stackoverflow.com/questions/48299466/django-rest-framework-passing-parameters-with-get-request-classed-based-views
+- Django - make requests mutable : https://stackoverflow.com/questions/12611345/django-why-is-the-request-post-object-immutable
 
 
 ### Benchmark 
