@@ -1,16 +1,22 @@
 # Links & references
 
-### Tutorials
+### Django
+
+##### Tutorials
  
 - Django - Auto-register app models : https://stackoverflow.com/questions/9443863/register-every-table-class-from-an-app-in-the-django-admin-page
 - Django - rest API : https://medium.com/@BennettGarner/build-your-first-rest-api-with-django-rest-framework-e394e39a482c
 - Django - rest framework : https://www.django-rest-framework.org
   
-### References 
+##### References 
 
 - Django - add paramaeters to get requests : https://stackoverflow.com/questions/48299466/django-rest-framework-passing-parameters-with-get-request-classed-based-views
 - Django - make requests mutable : https://stackoverflow.com/questions/12611345/django-why-is-the-request-post-object-immutable
 
+### API 
+
+* https://restfulapi.net/rest-api-design-tutorial-with-example/
+* https://restfulapi.net/rest-put-vs-post/
 
 ### Benchmark 
 
