@@ -4,7 +4,7 @@
 - [Technological Choices](#technological-choices)
   - [Which framework?](#which-framework)
       - [Summary](#summary)
-- [Which css framework?](#which-css-framework)
+  - [Which css framework?](#which-css-framework)
       - [Summary](#summary-1)
 
 ## Technological Choices 
@@ -21,7 +21,7 @@ The main purpose of React is to be fast, scalable and simple. It also uses the M
 | ----- | ----- |
 | <ul><li> Soft learning curve, there is a lot of documentation and React is relatively easy to learn. </li><li> It's easier to create dynamic web application since the framework uses features that permit less coding and easier implementation (HTML tag syntax, reusable components, HTML quotes,...). </li><li> Good performances. </li><li> Has a lot of interesting tools for development (like tools that allows to see the hierarchies of components). </li><li> Used by famous companies such as : **Airbnb,** **Netflix,** **Pinterest,** **Twitter,...** </li><li> Easier to debug with good search engines and in depth testing. </li><li> Appreciated by all the group members. </li> | <ul><li> It's continuously updated, which is a good thing but that implies that we should always keep an eye out for new and better methods.</li><li> The documentation is sometimes too old since the framework constantly changes. </li><li> The fact that React use JSX can be a barrier since it's not that easy to understand at first sight. </li></ul>|
 
-## Which css framework?
+### Which css framework?
 
 We chose to work with Bootstrap since it was partially known by all of the group members and since it's considered to be one of the most used frameworks. We didn't have much to compare it with so Bootstrap seemed to be an obvious choice. 
 
