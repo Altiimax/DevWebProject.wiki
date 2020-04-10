@@ -1,8 +1,28 @@
 # Specifications 
 
-Customer : Matthieu Michotte
+### Table of contents :
+  - [Context](#context)
+  - [Web-application objectives](#web-application-objectives)
+  - [Web-application utility](#web-application-utility)
+  - [User stories](#user-stories)
+    - [User types](#user-types)
+    - [General User stories](#general-user-stories)
+      - [Visitor (V)](#visitor-v)
+      - [Member (M)](#member-m)
+      - [GroupMember (GM)](#groupmember-gm)
+        - [Lender (GML)](#lender-gml)
+        - [Borrower (GMB)](#borrower-gmb)
+      - [GroupAdmin (GA)](#groupadmin-ga)
+      - [Privacy](#privacy)
+      - [Other specifications](#other-specifications)
+    - [Detailed User Stories](#detailed-user-stories)
+        - [V.3](#v3)
+        - [M.5](#m5)
+
 
 ## Context
+Customer : Matthieu Michotte
+
 The customer, would like to have a website where people could rent  or share various equipments or tools within a certain group such as :
 * Gardening tools
 * Electrical tools
@@ -66,6 +86,8 @@ The web-application is also coherent with the times we live in, where over-consu
   * __Borrower__ (GMB)
 * __GroupAdmin__ (GA): GroupMember that can manage the group. 
 > admin website
+
+### General User stories
 
 #### Visitor (V)
 1. As a visitor you can consult a list or a heat-map of all public groups to find a group in your area. 
