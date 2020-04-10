@@ -1,6 +1,6 @@
 # Specifications 
 
-### Table of contents :
+### Table of contents
   - [Context](#context)
   - [Web-application objectives](#web-application-objectives)
   - [Web-application utility](#web-application-utility)
@@ -77,7 +77,7 @@ The web-application is also coherent with the times we live in, where over-consu
 
 ## User stories
 
-#####  User types:
+#####  User types
 
 * __Visitor__ (V) : Person that doesn't have an account.
 * __Member__ (M): Person that has an account.

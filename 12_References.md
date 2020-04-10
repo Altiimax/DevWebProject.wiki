@@ -1,4 +1,4 @@
-# Links & references
+# References
 
 ### Django
 

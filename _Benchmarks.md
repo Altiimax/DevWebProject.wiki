@@ -56,7 +56,7 @@ The main purpose of React is to be fast, scalable and simple. It also uses the M
 
 We chose to work with Bootstrap since it was partially known by all of the group members and since it's considered to be one of the most used frameworks. We didn't have much to compare it with so Bootstrap seemed to be an obvious choice. 
 
-##### To resume :
+##### To summarize :
 
 | PRO'S | CON'S |
 | ----- | ----- |
