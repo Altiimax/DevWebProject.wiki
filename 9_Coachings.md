@@ -1,0 +1,117 @@
+# Installation <!-- omit in toc --> 
+
+### Table of contents <!-- omit in toc -->
+- [Coaching 1: 19/02](#coaching-1-1902)
+  - [Topics to cover](#topics-to-cover)
+  - [Comments per topic](#comments-per-topic)
+- [Coaching 2: 04/03](#coaching-2-0403)
+  - [Topics to cover](#topics-to-cover-1)
+  - [Comments per topic](#comments-per-topic-1)
+- [Coaching 3: 11/03](#coaching-3-1103)
+  - [Topics to cover](#topics-to-cover-2)
+  - [Comments per topic](#comments-per-topic-2)
+- [Coaching 4: 18/03](#coaching-4-1803)
+  - [Topics to cover](#topics-to-cover-3)
+  - [Comments per topic](#comments-per-topic-3)
+- [Coaching 5: 25/03](#coaching-5-2503)
+  - [Topics to cover](#topics-to-cover-4)
+  - [Comments per topic](#comments-per-topic-4)
+- [Coaching 6: XX/04](#coaching-6-xx04)
+  - [Topics to cover](#topics-to-cover-5)
+  - [Comments per topic](#comments-per-topic-5)
+- [Coaching 7: XX/04](#coaching-7-xx04)
+  - [Topics to cover](#topics-to-cover-6)
+  - [Comments per topic](#comments-per-topic-6)
+- [Coaching 8: XX/04](#coaching-8-xx04)
+  - [Topics to cover](#topics-to-cover-7)
+  - [Comments per topic](#comments-per-topic-7)
+
+## Coaching 1: 19/02
+__Theme : Analyse__ 
+### Topics to cover
+
+### Comments per topic
+
+
+## Coaching 2: 04/03
+__Theme : Choix Technologies + Prototype backend__
+### Topics to cover
+
+### Comments per topic
+
+
+## Coaching 3: 11/03
+__Theme : Prototype Frontend__
+### Topics to cover
+
+### Comments per topic
+
+
+## Coaching 4: 18/03
+__Theme : API__
+### Topics to cover
+1. API Documentation 
+   https://documenter.getpostman.com/view/10766769/SzS7Rmiy?version=latest#c0580a28-18f6-4d29-a045-0decf58798a1
+
+2. Demonstrating functional API endpoints
+   -> See Postman
+
+3. Tests
+   -> Not yet implemented
+
+4. API implementation with the front end
+   -> Not yet implemented
+
+5. Api authentification
+   -> We have created a user Django. At this time, only this user can accès the API.
+
+6. DB is set-up and operational
+   -> See DB diagram
+   -> DB is set-up on a raspberry pi and accessible to all the group-members.
+   -> Dummy-data is used for testing purposes
+
+7. User stories
+
+
+### Comments per topic
+1. /
+2. Refactor all the endpoints to avoid creating one endpoint for each request but rather create one endpoint for each major request along with detailed sub-endpoints. 
+3. Not urgent but see : postman test, SoapUi, Catalogne studio,...
+4. /
+5. Maybe create different users for different purposes? 
+6. Re-arrange diagram to have a upwards stream. Raspberry is not a long term solution, maybe use the currently available VPS's ?
+7. Add api-request to corresponding steps of the detailed US. What is the price ? how is it defined ? => clarify
+
+## Coaching 5: 25/03
+__Theme : Collaboration - Equipe__
+### Topics to cover
+1. GitHub
+2. Trello
+3. Clockify
+4. General group feeling
+   
+### Comments per topic
+1. What git-workflow are we going to use? Better organise code-writing repartition? (not really since a lot of the code is written in branches and thus not visible in the analytics!) Add links to different management-tools. 
+2. Implementing User-Stories, modify tags to add clarity
+3. Output graphics with the work-repartition by tag
+4. /
+
+## Coaching 6: XX/04
+__Theme : Fonctionalités- User Stories__
+### Topics to cover
+
+### Comments per topic
+
+
+## Coaching 7: XX/04
+__Theme : Testing__
+### Topics to cover
+
+### Comments per topic
+
+
+## Coaching 8: XX/04
+__Theme : Securité__
+### Topics to cover
+
+### Comments per topic

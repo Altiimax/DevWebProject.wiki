@@ -1,11 +1,24 @@
 # Front end <!-- omit in toc --> 
 
 ### Table of contents <!-- omit in toc -->
+- [Foreword](#foreword)
+  - [What strategy for our web app?](#what-strategy-for-our-web-app)
 - [Technological Choices](#technological-choices)
   - [Which framework?](#which-framework)
       - [Summary](#summary)
   - [Which css framework?](#which-css-framework)
       - [Summary](#summary-1)
+
+## Foreword
+
+### What strategy for our web app?
+Throughout our courses of web development, we've seen three ways of designing the architecture of a web application : 
+* Using a thin-client (th calculation load is on the server side (also known as fat-server)).
+* Using a fat-client (the calculation load is on the client-side (also known as thin-server)).
+* Split the load between both server and client.
+
+We discussed and did some research to see which solution suits best to meet the constraints of our application. We decided to go for a somewhat thin-client since our application is centralized around an interactive map. This will provide the users with a smooth interface and a better UX. Furthermore, the maintenance and updates are way more efficient since we only have to do it on the server. The way people will access the data will not change a lot. It allows us to have a better perspective of evolution.
+
 
 ## Technological Choices 
 
