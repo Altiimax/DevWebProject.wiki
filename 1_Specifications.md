@@ -91,7 +91,8 @@ The web-application is also coherent with the times we live in, where over-consu
 
 #### Visitor (V)
 1. As a visitor you can consult a list or a heat-map of all public groups to find a group in your area. 
-2. As a visitor you can consult a brief overview of a group to get more information about the available tools and amount of members in said group.
+2. As a visitor you can search for a tool near a location you entered to find a group that contains that tool.
+   > This US is detailed at the end of this document. [go to detail](#V.2)
 3. As a visitor you can create an account to become member (sign-up).
    > This US is detailed at the end of this document. [go to detail](#V.3)
  
@@ -152,6 +153,32 @@ The web-application is also coherent with the times we live in, where over-consu
 ### Detailed User Stories 
 
 To retrieve data or manipulate the database, use the following API : [TOOLBOX API](https://documenter.getpostman.com/view/10766769/SzS7Rmiy?version=latest#a962091d-faa8-4de3-bca3-71fbc708f16b)
+
+##### V.2
+> _As a visitor you can search for a tool near a location you entered to find a group that contains that tool._ 
+
+* __As a visitor I have complete the form at the home page__
+
+* __I have to click on the "search" button__
+  * When the search button is clicked, an API request is made to find all public groups that contain the given tool and are within range of the given location. 
+  * The results of this request can be displayed in two ways :
+    1. a list of all groups and their description
+    2. a map with a marker for each group 
+
+* __I can click on a group to show more details__
+  * A small popup should display the following information :
+    * the group's name
+    * the group's location
+    * the total amount of members 
+    * all the tools it contains
+    * A "JOIN" button (will not work if the user is a visitor!)
+    -> all these items should be retrieved using the api
+  
+* __If I want to be able to borrow a tool, I need to become a member!__
+  * See user story V.3
+
+![mokup](./img/Index_mok.png)
+
 
 ##### V.3 
 > _As a visitor you can create an account to become member (sign-up)._
