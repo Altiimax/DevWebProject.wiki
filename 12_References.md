@@ -44,3 +44,6 @@
 ##### Wich css framework?
 * https://www.ostraining.com/blog/coding/bootstrap/?fbclid=IwAR0d7aQkfTv6EnSqgJmr_sDqQUJcDYxUdkOS6kWCnZPZ4zRWrpGTpf596mk
 * https://bootstrapcreative.com/pros-cons-using-bootstrap-web-development/?fbclid=IwAR0XAm5gqqSemWIkUz-5GDwupC9pD49uu79MhNlTZWkU_6yleLN6Y5Rf49A
+
+### Git Workflow
+* https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow
