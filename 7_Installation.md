@@ -10,7 +10,6 @@
 - [Front end](#front-end)
   - [First installation](#first-installation-1)
   - [Start development server](#start-development-server-1)
-  - [Update packages](#update-packages-1)
 
 :heavy_exclamation_mark: Be sure to use the correct commands depending on your operating system (Unix-based or Windows)
 
@@ -22,7 +21,7 @@ The very first step is to retrieve all the files from our GitHub repository eith
     ```
 2. by manually downloading the repository: [download](https://github.com/Altiimax/DevWebProject/archive/master.zip)
 
-Once the repository is cloned or extractedn you should have a file-structure similar to the this : (minor changes may be present!)
+Once the repository is cloned or extracted you should have a file-structure similar to the this : (minor changes may be present!)
 ```bash
 .
 └── DevWebProject
@@ -58,7 +57,6 @@ Once the repository is cloned or extractedn you should have a file-structure sim
 
 
 ## Back end 
-
 ### First installation 
 In order to run our project we have to set-up our python virtual environment with all the necessary packages such as Django etc.
 
@@ -74,7 +72,7 @@ In order to run our project we have to set-up our python virtual environment wit
     py -v
     pip -V  
     ```
-2. Move to the _toolbox_website_ directory
+2. Navigate to the _toolbox_website_ directory
     ```bash
     cd .../DevWebProject/toolbox_website
     ```
@@ -124,7 +122,7 @@ In order to run our project we have to set-up our python virtual environment wit
     ```
 
 ### Start development server 
-1. Move to the _toolbox_website_ directory
+1. Navigate to the _toolbox_website_ directory
     ```bash
     cd .../DevWebProject/toolbox_website
     ```
@@ -138,7 +136,7 @@ In order to run our project we have to set-up our python virtual environment wit
     # WINDOWS #
     venv/Scripts/activate   # activating venv
     ```
-3. Move to the _toolbox_django_ directory
+3. Navigate to the _toolbox_django_ directory
     ```bash
     cd toolbox_django
     ```
@@ -166,7 +164,7 @@ In order to run our project we have to set-up our python virtual environment wit
 
 ### Update packages 
 You should consider updating your packages if any changes were made in the _requirements.txt_ file. 
-1. Move to the _toolbox_website_ directory
+1. Navigate to the _toolbox_website_ directory
     ```bash
     cd .../DevWebProject/toolbox_website
     ```
@@ -183,5 +181,38 @@ You should consider updating your packages if any changes were made in the _requ
 
 ## Front end 
 ### First installation
+
+1. Check that you have nodeJs and npm installed 
+    ```bash
+    node -v
+    > v12.16.1
+    npm -v
+    > 6.13.7
+    ```
+    If it's not the case please install them from here : https://nodejs.org/en/download/
+2. Navigate to the _toolbox_react_ directory
+    ```bash
+    cd .../DevWebProject/toolbox_website/toolbox_react
+    ```
+3. Install/update all packages from the _package.json_ file
+    ```bash
+    npm update
+    ```
+
 ### Start development server 
-### Update packages 
+To start the React development server simply use the following command 
+```bash
+npm start
+```
+If everything has started normally, a localhost webpage should be opened and the terminal output should looks like this :
+```bash
+Compiled successfully!
+
+You can now view toolbox_react in the browser.
+
+  Local:            http://localhost:3000
+  On Your Network:  http://192.168.1.16:3000    #this ip might be different!
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+```
