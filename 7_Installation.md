@@ -85,7 +85,7 @@ In order to run our project we have to set-up our python virtual environment wit
     # -------------------------- #
 
     # WINDOWS #
-    python3 -m venv venv         # creating venv
+    py -m venv venv         # creating venv
     venv/Scripts/activate   # activating venv
     ```
 4. Install all required modules using the _requirements.txt_ file    
