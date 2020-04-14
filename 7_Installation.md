@@ -130,7 +130,13 @@ In order to run our project we have to set-up our python virtual environment wit
     ```
 4. Start development server 
     ```bash
+    # UNIX #
     python3 manage.py runserver
+    
+    # -------------------------- #
+
+    # WINDOWS #
+    py manage.py runserver
     ```
 5. The server should have started with the following information :
     ```bash
