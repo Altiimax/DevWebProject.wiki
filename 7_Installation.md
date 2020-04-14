@@ -85,28 +85,16 @@ In order to run our project we have to set-up our python virtual environment wit
     # -------------------------- #
 
     # WINDOWS #
-    py -m venv venv         # creating venv
+    python3 -m venv venv         # creating venv
     venv/Scripts/activate   # activating venv
     ```
 4. Install all required modules using the _requirements.txt_ file    
     ```bash
-    # UNIX #
     pip3 install -r requirements.txt
-
-    # -------------------------- #
-
-    # WINDOWS #
-    pip install -r requirements.txt
     ```
 5. Check that all modules were correctly installed 
     ```bash
-    # UNIX #
     pip3 freeze
-
-    # -------------------------- #
-
-    # WINDOWS #
-    pip freeze
     ```
     Should output something similar to this : 
     ```properties
@@ -142,13 +130,7 @@ In order to run our project we have to set-up our python virtual environment wit
     ```
 4. Start development server 
     ```bash
-    # UNIX #
     python3 manage.py runserver
-   
-    # -------------------------- #
-
-    # WINDOWS #
-    py manage.py runserver
     ```
 5. The server should have started with the following information :
     ```bash
@@ -170,13 +152,7 @@ You should consider updating your packages if any changes were made in the _requ
     ```
 2. Update packages
     ```bash
-    # UNIX #
-    pip3 install --upgrade --force-reinstall -r requirements.txt
-
-    # -------------------------- #
-
-    # WINDOWS #
-    pip install --upgrade --force-reinstall -r requirements.txt
+    pip3 install -r requirements.txt
     ```
 
 ## Front end 
