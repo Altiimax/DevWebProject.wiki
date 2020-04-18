@@ -18,11 +18,15 @@
   
 - [Authentication](https://medium.com/@dakota.lillie/django-react-jwt-authentication-5015ee00ef9a)
 
+- [Testing ViewSets](https://stackoverflow.com/questions/48434485/specifying-basic-authentication-credentials-for-a-django-rest-framework-api-clie)
+
 ### API 
 
 - [Restfull API design](https://restfulapi.net/rest-api-design-tutorial-with-example/)
 
 - [API Put VS Post](https://restfulapi.net/rest-put-vs-post/)
+  
+- [Rest Framework testing](https://www.django-rest-framework.org/api-guide/testing/)
 
 ### React
 
