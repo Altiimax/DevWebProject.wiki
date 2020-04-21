@@ -54,21 +54,21 @@ __Theme : API__
    https://documenter.getpostman.com/view/10766769/SzS7Rmiy?version=latest#c0580a28-18f6-4d29-a045-0decf58798a1
 
 2. Demonstrating functional API endpoints
-   -> See Postman
+   - See Postman
 
 3. Tests
-   -> Not yet implemented
+   - Not yet implemented
 
 4. API implementation with the front end
-   -> Not yet implemented
+   - Not yet implemented
 
 5. Api authentification
-   -> We have created a user Django. At this time, only this user can accès the API.
+   - We have created a user Django. At this time, only this user can accès the API.
 
 6. DB is set-up and operational
-   -> See DB diagram
-   -> DB is set-up on a raspberry pi and accessible to all the group-members.
-   -> Dummy-data is used for testing purposes
+   - See DB diagram
+   - DB is set-up on a raspberry pi and accessible to all the group-members.
+   - Dummy-data is used for testing purposes
 
 7. User stories
 
@@ -100,24 +100,24 @@ __Theme : Collaboration - Equipe__
 __Theme : Fonctionalités- User Stories__
 ### Topics to cover 
 1. From previous coachings:
-    -> Huge git-wiki overhaul
-    -> User-Stories implementing in Trello
-    -> Clockify, graph/task 
+    -  Huge git-wiki overhaul
+    -  User-Stories implementing in Trello
+    -  Clockify, graph/task 
 
 2. Show User stories in Trello
    
 3. Show Implementation
    1. User Story V.2 implementation 
-      -> not done yet
+      - not done yet
 
    2. User Story V.3 implementation 
-      -> 99% completed : we only need to redirect to correct page 
+      - 99% completed : we only need to redirect to correct page 
 
    3. User Story M.5 implementation 
-      -> not done yet
+      - not done yet
 
 4. App is deployed on server 
-    -> not done yet  
+    - not done yet  
 
 
 ### Comments per topic
