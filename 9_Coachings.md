@@ -98,9 +98,15 @@ __Theme : Collaboration - Equipe__
 
 ## Coaching 6: XX/04
 __Theme : Fonctionalités- User Stories__
-### Topics to cover
-1. Show User stories in Trello
-2. Show Implementation
+### Topics to cover 
+1. From previous coachings:
+    -> Huge git-wiki overhaul
+    -> User-Stories implementing in Trello
+    -> Clockify, graph/task 
+
+2. Show User stories in Trello
+   
+3. Show Implementation
    1. User Story V.2 implementation 
       -> not done yet
 
@@ -110,7 +116,7 @@ __Theme : Fonctionalités- User Stories__
    3. User Story M.5 implementation 
       -> not done yet
 
-3. App is deployed on server 
+4. App is deployed on server 
     -> not done yet  
 
 
