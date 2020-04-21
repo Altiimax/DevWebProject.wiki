@@ -257,8 +257,7 @@ To retrieve data or manipulate the database, use the following API : [TOOLBOX AP
 * __I have to click on the confirm button__
   * If all fields are valid 
     1. The "Tool name" field, the "Tool description" field and the "Tool price" field  should be recovered from the form. The "Id_Person" (PK) of the current user should also be retrieved. All this data should be sent with a post request to the "Tools" table in the database. 
-    2. All the images should be send with a post request to the "ToolImages" table in the database and each of the Id's of those images should be retrieved in an array.
-    3. For each image, a post request should be made to add the "Id_Person" field of the current user and the "Id_ToolImage" field of the image to the "ToolsToolImage" table in the database. 
+    2. All the images should be send with a post request to the "ToolImages" table in the database.
     * The popup-window is closed 
     * The new tool is visible in his tool-list on the "my-tools" page.
   * else
