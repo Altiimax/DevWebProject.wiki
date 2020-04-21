@@ -16,6 +16,7 @@
       - [Privacy](#privacy)
       - [Other specifications](#other-specifications)
     - [Detailed User Stories](#detailed-user-stories)
+        - [V.2](#v2)
         - [V.3](#v3)
         - [M.5](#m5)
 

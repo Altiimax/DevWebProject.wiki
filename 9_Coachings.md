@@ -99,6 +99,20 @@ __Theme : Collaboration - Equipe__
 ## Coaching 6: XX/04
 __Theme : Fonctionalités- User Stories__
 ### Topics to cover
+1. Show User stories in Trello
+2. Show Implementation
+   1. User Story V.2 implementation 
+      -> not done yet
+
+   2. User Story V.3 implementation 
+      -> 99% completed : we only need to redirect to correct page 
+
+   3. User Story M.5 implementation 
+      -> not done yet
+
+3. App is deployed on server 
+    -> not done yet  
+
 
 ### Comments per topic
 
