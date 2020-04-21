@@ -16,7 +16,7 @@
 - [Coaching 5: 25/03](#coaching-5-2503)
   - [Topics to cover](#topics-to-cover-4)
   - [Comments per topic](#comments-per-topic-4)
-- [Coaching 6: XX/04](#coaching-6-xx04)
+- [Coaching 6: 22/04](#coaching-6-2204)
   - [Topics to cover](#topics-to-cover-5)
   - [Comments per topic](#comments-per-topic-5)
 - [Coaching 7: XX/04](#coaching-7-xx04)
@@ -96,7 +96,7 @@ __Theme : Collaboration - Equipe__
 3. Output graphics with the work-repartition by tag
 4. /
 
-## Coaching 6: XX/04
+## Coaching 6: 22/04
 __Theme : Fonctionalités- User Stories__
 ### Topics to cover 
 1. From previous coachings:
