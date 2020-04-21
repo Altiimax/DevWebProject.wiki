@@ -158,7 +158,7 @@ To retrieve data or manipulate the database, use the following API : [TOOLBOX AP
 ##### V.2
 > _As a visitor you can search for a tool near a location you entered to find a group that contains that tool._ 
 
-* __As a visitor I have complete the form at the home page__
+* __As a visitor I have to complete the form at the home page__
 
 * __I have to click on the "search" button__
   * When the search button is clicked, an API request is made to find all public groups that contain the given tool and are within range of the given location. 
