@@ -103,12 +103,13 @@ __Theme : Fonctionalités- User Stories__
     -  Huge git-wiki overhaul
     -  User-Stories implementing in Trello
     -  Clockify, graph/task 
+    -  Git workflow -> can we make our own workflow based on other ones
 
 2. Show User stories in Trello
    
 3. Show Implementation
    1. User Story V.2 implementation 
-      - not done yet
+      - 50% done
 
    2. User Story V.3 implementation 
       - 99% completed : we only need to redirect to correct page 
@@ -119,9 +120,14 @@ __Theme : Fonctionalités- User Stories__
 4. App is deployed on server 
     - not done yet  
 
+5. General advancement discussion 
 
 ### Comments per topic
-
+1. Add general priority order to User-Stories
+2. /
+3. 
+   - Adapt User-stories to how they realy are implemented
+   - Correct Sign-in email bug -> backend 
 
 ## Coaching 7: XX/04
 __Theme : Testing__
