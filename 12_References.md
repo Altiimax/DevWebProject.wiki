@@ -16,6 +16,8 @@
   
 - [Django - make requests mutable](https://stackoverflow.com/questions/12611345/django-why-is-the-request-post-object-immutable)
   
+- [Django - Routing](https://medium.com/the-andela-way/understanding-the-fundamentals-of-routing-in-react-b29f806b157e) 
+
 - [Authentication](https://medium.com/@dakota.lillie/django-react-jwt-authentication-5015ee00ef9a)
 
 - [Testing ViewSets](https://stackoverflow.com/questions/48434485/specifying-basic-authentication-credentials-for-a-django-rest-framework-api-clie)
