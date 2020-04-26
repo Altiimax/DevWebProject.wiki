@@ -126,8 +126,10 @@ __Theme : Fonctionalités- User Stories__
 1. Add general priority order to User-Stories
 2. /
 3. 
-   - Adapt User-stories to how they realy are implemented
+   - Adapt User-stories to how they really are implemented
    - Correct Sign-in email bug -> backend 
+4. /
+5. Good discussion, better view of what to expect about the evaluation of the project. 
 
 ## Coaching 7: XX/04
 __Theme : Testing__

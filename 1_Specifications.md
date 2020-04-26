@@ -89,62 +89,65 @@ The web-application is also coherent with the times we live in, where over-consu
 > admin website
 
 ### General User stories
+> :warning: Order of priority is defined by : "#Px" where x is a number. The lower x, the higher the priority level. 
 
 #### Visitor (V)
-1. As a visitor you can consult a list or a heat-map of all public groups to find a group in your area. 
-2. As a visitor you can search for a tool near a location you entered to find a group that contains that tool.
-   > This US is detailed at the end of this document. [go to detail](#V.2)
-3. As a visitor you can create an account to become member (sign-up).
-   > This US is detailed at the end of this document. [go to detail](#V.3)
+1. __#P1__ As a visitor you can create an account to become member (sign-up).
+   > This US is detailed at the end of this document. [go to detail](#V.1-__#P1__)
+2. __#P2__ As a visitor you can search for a tool near a location you entered to find a group that contains that tool.
+   > This US is detailed at the end of this document. [go to detail](#V.2-__#P2__)
+3. __#P13__ As a visitor you can consult a list or a heat-map of all public groups to find a group in your area. 
+
+
  
 #### Member (M)
-1. As a member you can sign-in into your account to consult user-specific data.
-2. As a member you can consult a list or a heat-map of all public groups to find a group  in your area.
-3. As a member you can ask to join a public group to be part of the said group.
-4. As a member you can accept or deny an invitation to join a public or private group. 
-5. As a member you can add tools to your toolbox to be able to share/rent them in a certain group (these tools are not visible to the public outside of a group)
-   > This US is detailed at the end of this document. [go to detail](#M.5)
+1. __#P/__ As a memeber you can do everything a visitor can do.
+2. __#P3__ As a member you can sign-in into your account to consult user-specific data.
+3. __#P4__ As a member you can add tools to your toolbox to be able to share/rent them in a certain group (these tools are not visible to the public outside of a group)
+   > This US is detailed at the end of this document. [go to detail](#M.3-__#P3__)
+4. __#P5__ As a member you can create a new group (either public or private) to help increase the community and fullfil your needs.
+5. __#P6__ As a member you can ask to join a public group to be part of the said group.
+6. __#P12__ As a member you can accept or deny an invitation to join a public or private group. 
+
+
 
 #### GroupMember (GM)
-1. As a groupMember you can do everything a Member can do.
-2. As a groupMember you can consult the groups you are in to have an overview of said groups.
-3. As a groupMember you can search for a specific tool inside a specific group or over all your groups to find someone near you who's renting/sharing it.
-4. As a groupMember you can narrow the search to be more precise with multiple filters such as:
+1. __#P/__ As a groupMember you can do everything a Member can do.
+2. __#P7__ As a groupMember you can consult the specification of a tool and contact the owner by email.
+4. __#P14__ As a groupMember you can narrow the search to be more precise with multiple filters such as:
    1. A particular group 
    2. Distance from position
    3. Availability
    4. Lender's rating
-   5. (Price)
-5. As a groupMember you can consult a list of the found tools or display them on a heat-map to have a better overview and choose more easily.
-6. As a groupMember you can consult the specification of a tool and check it's availability on a calendar to be able to choose the right tool for the right moment. 
-7. As a groupMember you can create a new group (either public or private) to help increase the community and fullfil your needs.
-8. As a groupMember you can suggest a new groupMember to the GroupAdmin to help him populate the group with interested people. 
+   5. (Price) 
+5. __#P15__ As a groupMember you can consult the groups you are in to have an overview of said groups.
+6. __#P16__ As a groupMember you can suggest a new groupMember to the GroupAdmin to help him populate the group with interested people. 
 
 ##### Lender (GML)
 > Is a GroupMember that lends a tool to a borrower.
-1. As a lender you can add one of your tools to a specific group and specify :
+1. __#P8__ As a lender you can add one of your tools to a specific group and specify :
    1. the maximum duration of the lease 
    2. extra borrow conditions 
    3. (the price/day) 
-2. As a lender you can rate/write a review on the Borrower to help others in the making of an opinion on a borrower. 
+2. __#P9__ As a lender you can rate/write a review on the Borrower to help others in the making of an opinion on a borrower. 
  
 ##### Borrower (GMB)
 > Is a GroupMember who lends a tool from a Lender. 
-1. As a borrower you can rate/write a review on:
+1. __#P10__ As a borrower you can rate/write a review on:
    1. the tool's quality
    2. the tool's state
    3. (the tools's price)
    4. the Lender
 
 #### GroupAdmin (GA)
-1. As a groupAdmin you can do everything a GroupMember can do.
-2. As a groupAdmin you can accept/deny join requests from Members/GroupMembers to wisely populate the group.
-3. As a groupAdmin you can accept/deny a GroupMember suggestion to wisely populate the group.
-4. As a groupAdmin you can ban people from the group (under certain conditions) to prevent bad borrowers or lenders to stay in the group. 
+1. __#P/__ As a groupAdmin you can do everything a GroupMember can do.
+2. __#P11__ As a groupAdmin you can accept/deny join requests from Members/GroupMembers to wisely populate the group.
+3. __#P17__ As a groupAdmin you can accept/deny a GroupMember suggestion to wisely populate the group.
+4. __#P18__ As a groupAdmin you can ban people from the group (under certain conditions) to prevent bad borrowers or lenders to stay in the group. 
 
 #### Privacy
 1. The website should never give the exact location of a tool but a general area. 
-2. All communication should be exclusively done via the website itself (user accounts with integrated message-box) but an email should in case of a new message.
+2. All communication should be exclusively done via the website itself (user accounts with integrated message-box) but an email should in case of a new message. (bonus)
 
 #### Other specifications
 1. The website needs to be simple and clear 
@@ -155,7 +158,72 @@ The web-application is also coherent with the times we live in, where over-consu
 
 To retrieve data or manipulate the database, use the following API : [TOOLBOX API](https://documenter.getpostman.com/view/10766769/SzS7Rmiy?version=latest#a962091d-faa8-4de3-bca3-71fbc708f16b)
 
-##### V.2
+##### V.1 __#P1__ 
+> _As a visitor you can create an account to become member (sign-up)._
+
+* __As a visitor I have to click on the sign-up button.__
+  * This operation brings up a popup with a form containing the following fields 
+    * email adress : email (required)
+    * first name : char(50) (required)
+    * last name : char(30) (required)
+    * birthdate : date (required)
+    * alias : char(20) (required)
+    * password : char (required)
+    * password confirmation : char (required)
+  
+* __I have to complete the from__
+  * If and when the "alias" field is being completed, a check should be started to :
+    * check the uniqueness of the alias against all other aliases present in the "Persons" table in the database.
+      * if the alias is already taken : 
+        * a side-note should explain the raison 
+      * else
+        * /
+  * When the "birthdate" field is being completed, a check should be started to :
+    * check that the user is at least 18 y/o.
+      * if the birthdate is not valid :
+        * a side-note should explain the raison 
+      * else
+        * /
+  * When the "email" field is being completed, a check should be started to :
+    * check the validity of the email address
+    * check the uniqueness of the email against all other emails present in the "Persons" table in the database. 
+      * if the email is not valid :
+        * a side-note should explain the raison 
+      * else
+        * /
+  * When the "password" field is being completed, a check should be started to :
+    * check that the password contains at least 8 characters.
+      * if the password is not valid :
+        * a side-note should explain the raison 
+      * else
+        * / 
+  * When the "password confirmation" field is being completed, a check should be started to :
+    * check that the passwords are the same
+      * if the password is not valid :
+        * a side-note should explain the raison 
+      * else
+        * / 
+  
+  > a check should be started at each input of the user (except on birthdate)
+
+* __I have to click on the confirm button__
+  * If all fields are valid 
+    * The form should be recovered and a post request should be made to input all the data to the "Persons" table in the database. 
+    * The popup-window is closed. 
+    * The new member should receive a confirmation email.
+    * The new member (former visitor) is immediately logged-in and is redirected to the web-site homepage.
+  * else 
+    * /
+  
+* __At any time of the process, I can abort the sing-in by clicking on the cancel button__
+  * All the fields are cleared 
+  * Nothing is send to the database
+  * The popup-window is closed 
+
+![mokup](./img/Sign-Up_mok.png)
+
+
+##### V.2 __#P2__
 > _As a visitor you can search for a tool near a location you entered to find a group that contains that tool._ 
 
 * __As a visitor I have to complete the form at the home page__
@@ -176,71 +244,15 @@ To retrieve data or manipulate the database, use the following API : [TOOLBOX AP
     -> all these items should be retrieved using the api
   
 * __If I want to be able to borrow a tool, I need to become a member!__
-  * See user story V.3
+  * See user story V.1
 
-![mokup](./img/Index_mok.png)
-
-
-##### V.3 
-> _As a visitor you can create an account to become member (sign-up)._
-
-* __As a visitor I have to click on the sign-up button.__
-  * This operation brings up a popup with a from containing the following fields 
-    * last name : char(50) (required)
-    * first name : char(30) (required)
-    * alias : char(20) (optional)
-    * birthdate : date (required) 
-    * email adress : email (required)
-  
-* __I have to complete the from__
-  * If and when the "alias" field is being completed, a check should be started to :
-    * verify the uniqueness of the alias against all other aliases present in the "Persons" table in the database.
-      * if the alias is already taken : 
-        * text should be displayed in red
-        * a side-note should explain the raison 
-      * else
-        * /
-  * When the "birthdate" field is being completed, a check should be started to :
-    * verify that the user is at least 18 y/o.
-      * if the birthdate is not valid :
-        * text should be displayed in red
-        * a side-note should explain the raison 
-      * else
-        * /
-  * When the "email" field is being completed, a check should be started to :
-    * verify the validity of the email address
-    * verify the uniqueness of the email against all other emails present in the "Persons" table in the database. 
-      * if the email is not valid :
-        * text should be displayed in red
-        * a side-note should explain the raison 
-      * else
-        * /
-  * If a field passed all checks (required, uniqueness, validity)
-    * A green "V" icon should be placed next to the field.
-  
-  > a check should be started at each input of the user (except on birthdate)
-
-* __I have to click on the confirm button__
-  * If all fields are valid 
-    * The form should be recovered and a post request should be made to input all the data to the "Persons" table in the database. 
-    * The popup-window is closed. 
-    * The new member should receive a confirmation email.
-    * The new member (former visitor) is immediately logged-in and is redirected to the web-site homepage.
-  * else 
-    * /
-  
-* __At any time of the process, I can abort the sing-in by clicking on the cancel button__
-  * All the fields are cleared 
-  * Nothing is send to the database
-  * The popup-window is closed 
-
-![mokup](./img/Sign-Up%20mok.png)
+![mokup](./img/Home_mok.png)
 
 
-##### M.5 
+##### M.3 __#P3__
 > _As a member you can add tools to your toolbox to be able to share/rent them in a certain group (these tools are not visible to the public outside of a group)_
 
-* __As a member I can add a new tool to my toolbox by clicking on the "add new tool" button on the "my tools" page.__
+* __As a member I can add a new tool to my toolbox by clicking on the "add new tool" button on the "my tools" section in my profile page.__
   * This operation brings up a popup with a from containing the following fields 
     * Tool name : char(30) (required)
     * Tool description : text (optional)
@@ -248,7 +260,6 @@ To retrieve data or manipulate the database, use the following API : [TOOLBOX AP
     * 5 image place holders (Minimum 1 image required)
 
 * __I have to complete the from__
-  * The user can define a currency for the price. 
   * The price must be between 0.00 and 999999,99 
   * The user has 2 possibilities to add an image :
     * drag and drop into the popup
@@ -268,4 +279,4 @@ To retrieve data or manipulate the database, use the following API : [TOOLBOX AP
   * Nothing is send to the database
   * The popup-window is closed 
 
-![mokup](./img/Add_tool_mok.png)
+![mokup](./img/Add_Tool_mok.png)
