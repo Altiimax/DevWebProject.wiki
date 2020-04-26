@@ -16,9 +16,9 @@
       - [Privacy](#privacy)
       - [Other specifications](#other-specifications)
     - [Detailed User Stories](#detailed-user-stories)
-        - [V.2](#v2)
-        - [V.3](#v3)
-        - [M.5](#m5)
+        - [V.1 #P1](#v1-__#p1__)
+        - [V.2 #P2](#v2-__#p2__)
+        - [M.3 #P4](#m3-__#p4__)
 
 
 ## Context
@@ -104,7 +104,7 @@ The web-application is also coherent with the times we live in, where over-consu
 1. __#P/__ As a memeber you can do everything a visitor can do.
 2. __#P3__ As a member you can sign-in into your account to consult user-specific data.
 3. __#P4__ As a member you can add tools to your toolbox to be able to share/rent them in a certain group (these tools are not visible to the public outside of a group)
-   > This US is detailed at the end of this document. [go to detail](#M.3-__#P3__)
+   > This US is detailed at the end of this document. [go to detail](#M.3-__#P4__)
 4. __#P5__ As a member you can create a new group (either public or private) to help increase the community and fullfil your needs.
 5. __#P6__ As a member you can ask to join a public group to be part of the said group.
 6. __#P12__ As a member you can accept or deny an invitation to join a public or private group. 
@@ -249,7 +249,7 @@ To retrieve data or manipulate the database, use the following API : [TOOLBOX AP
 ![mokup](./img/Home_mok.png)
 
 
-##### M.3 __#P3__
+##### M.3 __#P4__
 > _As a member you can add tools to your toolbox to be able to share/rent them in a certain group (these tools are not visible to the public outside of a group)_
 
 * __As a member I can add a new tool to my toolbox by clicking on the "add new tool" button on the "my tools" section in my profile page.__

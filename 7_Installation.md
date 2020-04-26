@@ -96,7 +96,7 @@ In order to run our project we have to set-up our python virtual environment wit
     ```bash
     pip3 freeze
     ```
-    Should output something similar to this : 
+    Should output something similar to this : (with possibly more packages !)
     ```properties
     asgiref==3.2.3
     Django==3.0.3
