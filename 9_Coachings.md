@@ -131,12 +131,25 @@ __Theme : Fonctionalités- User Stories__
 4. /
 5. Good discussion, better view of what to expect about the evaluation of the project. 
 
-## Coaching 7: XX/04
+## Coaching 7: 29/04
 __Theme : Testing__
 ### Topics to cover
+1. Added general priority to User-stories
+
+2. Backend testing shown and developped
+   - Mostly integration tests because we are working almost entirely with the API coming from our DB.
+
+3. Frontend testing shown and developped
+
+4. Coverage reports for both bacckend and frontend testing.
+   - Deep explanation on how it works aswell as what technologies were used for our intern testing.
 
 ### Comments per topic
-
+1. Unit tests are extremely fast to launch and proceed. If we need to access a Database, the tests will be way slower therefore it is advised to separate both categories.
+2. Important to test the results of the API. 
+   - Important to test on the content and not only the 200 status requests.
+   - At lmeast for the "main" ones.
+3. Need to implement end-to-end tests (aka automatized tests that simulate a client going through the website via a web browser)
 
 ## Coaching 8: XX/04
 __Theme : Securité__
