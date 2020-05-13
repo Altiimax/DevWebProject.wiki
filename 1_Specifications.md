@@ -19,6 +19,7 @@
         - [V.1 #P1](#v1-__#p1__)
         - [V.2 #P2](#v2-__#p2__)
         - [M.3 #P4](#m3-__#p4__)
+    - [Profile Page Flow-Chart](#Profile-page-flow-chart)
   
 
 
@@ -280,8 +281,10 @@ To retrieve data or manipulate the database, use the following API : [TOOLBOX AP
   * Nothing is send to the database
   * The popup-window is closed 
 
-![mokup](./img/Add_Tool_mok.png)
+![mokup](./img/Add-Tool_mok.png)
 
 
-### Profile page - flow-chart
+### Profile page flow chart
+> Use the zoom option of your browser to have a detailed view!
+
 ![flowchart](./img/Profile_flowchart.png)
