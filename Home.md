@@ -7,6 +7,8 @@ This project is based on a customer's need, in groups of 3 we'll be developing a
 We will have to develop the front-end as well as the back-end components of the web-application. The back-end must be on a server, interact with a database and has to be accessible through an API. 
 During the whole development and before any release, the web-application must validate tests. 
 
+Toolbox-app website : https://toolbox-app.herokuapp.com
+
 ## Project advancement 
 - [X] Project general idea approval
 - [X] Project analysis
@@ -14,7 +16,7 @@ During the whole development and before any release, the web-application must va
 - [X] Backend prototype
 - [X] Frontend prototype
 - [X] API 
-- [ ] Testing
+- [x] Testing
 - [ ] Security 
 
 ## Authors

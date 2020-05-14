@@ -76,3 +76,8 @@
 
 - [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 - [Gitflow Workflow (to go further)](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+
+
+### Deployement Heroku
+- [ django-react-heroku tutorial](https://www.youtube.com/watch?v=r0ECufCyyyw)
+- [ django - heroku documentation](https://books.google.be/books?id=gC0BCwAAQBAJ&pg=PT1088&lpg=PT1088&dq=django+import+whitenoise&source=bl&ots=GN1WB03QZf&sig=ACfU3U3wM9sT7mbJFry_c8qVXFc-RP1KeA&hl=en&sa=X&ved=2ahUKEwjq6e3H-rLpAhXF6qQKHbTOBQYQ6AEwDnoECAoQAQ#v=onepage&q=django%20import%20whitenoise&f=false)

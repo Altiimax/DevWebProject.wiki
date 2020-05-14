@@ -1,18 +1,90 @@
 # Installation <!-- omit in toc --> 
 
 ### Table of contents <!-- omit in toc -->
-- [Files](#files)
-- [Database](#database)
-- [Back end](#back-end)
-  - [First installation](#first-installation)
-  - [Start development server](#start-development-server)
-  - [Update packages](#update-packages)
-- [Front end](#front-end)
-  - [First installation](#first-installation-1)
-  - [Start development server](#start-development-server-1)
+- [In production](#in-production)
+- [In development](#in-development)
+  - [Files](#files)
+  - [Database](#database)
+    - [Fresh installation](#fresh-installation)
+    - [Setup from file](#setup-from-file)
+  - [Back end](#back-end)
+    - [First installation](#first-installation)
+    - [Start development server](#start-development-server)
+    - [Update packages](#update-packages)
+  - [Front end](#front-end)
+    - [First installation](#first-installation-1)
+    - [Start development server](#start-development-server-1)
 
 :heavy_exclamation_mark: Be sure to use the correct commands depending on your operating system (Unix-based or Windows)
 
+# In production
+Our website has been published using a web-hosting service called "Heroku".
+The following explanation is therefor only applicable for Heroku!
+
+0. Make sure that you have created the database on a server and that you have the correct login information. (see In Dev-section for DB installation)
+1. Create Heroku account [Heroku](https://id.heroku.com/login)
+2. Create Heroku app & install heroku CLI
+    > :warning: The app-name will be part of your website URL !
+3. Create a folder and navigate into it. 
+    ```bash
+    mkdir toolboxWebsite 
+    cd toolboxWebsite
+    ```
+4. Clone our repository into this folder.
+    ```bash
+    git clone https://github.com/Altiimax/DevWebProject.git
+    ```
+5. Move and/or delete the files and directories to obtain the following directory structure : (:warning: you MUST respect this structure !)
+    ```bash
+    .
+    ├── .git
+    ├── .gitignore
+    ├── Procfile
+    ├── build/
+    ├── manage.py
+    ├── package-lock.json
+    ├── package.json
+    ├── public/
+    ├── requirements.txt
+    ├── runtime.txt
+    ├── settings/
+    ├── src/
+    ├── toolbox_app/
+    └── toolsImgs/
+    ```
+6. Delete the .git file, initiate a new git repository and link to heroku's remote repository.
+    ```bash
+    rm -rf .git
+    git init
+    heroku git:remote -a 'your-app-name' 
+    #this instruction can be found on your Herocu dashboard webpage! 
+    ```
+7. Install the required buildpacks for Heroku to know what languages we used.
+    ```bash
+    heroku buildpacks:set heroku/python
+    heroku buildpacks:add --index 1 heroku/nodejs
+    ```
+8. Open __settings/settings.py__ and uncomment the marked lines for production. (see example below)
+   ```python
+   ########################################################
+    # ! CHECK BOTTOM OF FILE FOR PRODUCTION SETTINGS 
+    # ! CHECK FOR COMMENTS IN FILE FOR OTHER PRODUCTION SETTINGS
+    ########################################################
+
+    DEBUG = False # ! MUST BE SET TO FALSE IN PRODUCTION
+    
+    ...
+   ``` 
+9. Open __src/prod.json__ and change `"inDev": true`to `"inDev": false`
+10. Run the following commands and check for any errors. 
+    ```bash
+    git add -A
+    git commit -m "your commit information"
+    git push heroku master
+    ```
+11. Your website is online at https://`your-app-name`.herokuapp.com
+
+# In development 
 ## Files
 The very first step is to retrieve all the files from our GitHub repository either
 1. by cloning the repository to your local machine
@@ -53,8 +125,67 @@ Once the repository is cloned or extracted you should have a file-structure simi
 :warning: If you don't have the following file structure, please contact one of the project contributors. 
 
 ## Database 
-//TODO 
+### Fresh installation
+:warning: You must have postgreSQL installed. 
 
+1. Start your postgreSQL server.
+2. Open a terminal and connect to your postgresql server as root.
+   ```bash
+   psql postgres 
+   ```
+3. Créate a new user/role with the following information: name = 'admin', password = 'devweb2'.
+   ```bash
+   create role admin with login password 'devweb2'; 
+   ```
+4. Check if the user has been created.
+   ```bash
+   \du 
+   ```
+5. Add permissions to the newly created user
+   ```bash 
+   alter role admin createdb;
+   ```
+6. Check that the permissions have been added to the user.
+   ```bash
+   \du
+   ```
+7. Quit 
+   ```bash
+   \q
+   ```
+8. Reconnect to your postgresql server as the newly created user.
+   ```bash
+   psql postgres -U admin;
+   ```
+9. Créate our database scheme 'toolbox_db'
+   ```bash
+   create database toolbox_db;
+   ```
+10. Grant all privileges to the admin user (all privileges meaning the one we gave him in the first place)
+    ```bash
+    grant all privileges on database toolbox_db to admin;
+    \connect toolbox_db
+    ```
+11. Check that the database has been created and that the admin user has acces.
+    ```bash
+    \list
+    ```
+12. Quite
+    ```bash
+    \q
+    ```
+// TODO - create django user 
+
+### Setup from file
+// TODO 
+https://postgresapp.com/documentation/migrating-data.html
+```bash
+DB
+├── data
+│   ├── data.sql
+│   ├── postgresapp.sql.gz
+│   └── tables.sql
+```
 
 ## Back end 
 ### First installation 
