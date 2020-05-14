@@ -6,7 +6,7 @@
   - [Files](#files)
   - [Database](#database)
     - [Fresh installation](#fresh-installation)
-    - [Setup from file](#setup-from-file)
+    - [Setup from file (recommended)](#setup-from-file-recommended)
   - [Back end](#back-end)
     - [First installation](#first-installation)
     - [Start development server](#start-development-server)
@@ -174,9 +174,21 @@ Once the repository is cloned or extracted you should have a file-structure simi
     ```bash
     \q
     ```
-// TODO - create django user 
+13. Change the root password to prevent any easy attacks
+    ```bash
+    psql postgres
+    \password
+    # follow the instructions on cli
+    ```
+14. Once done, you will have to create a User in Django and migrate.
+    ```bash
+    python3 manage.py createsuperuser
+    # follow the instructions on cli
+    python3 manage.py makemigrations
+    python3 manage.py migrate
+    ```
 
-### Setup from file
+### Setup from file (recommended)
 // TODO 
 https://postgresapp.com/documentation/migrating-data.html
 ```bash
