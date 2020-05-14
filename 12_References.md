@@ -81,3 +81,11 @@
 ### Deployement Heroku
 - [ django-react-heroku tutorial](https://www.youtube.com/watch?v=r0ECufCyyyw)
 - [ django - heroku documentation](https://books.google.be/books?id=gC0BCwAAQBAJ&pg=PT1088&lpg=PT1088&dq=django+import+whitenoise&source=bl&ots=GN1WB03QZf&sig=ACfU3U3wM9sT7mbJFry_c8qVXFc-RP1KeA&hl=en&sa=X&ved=2ahUKEwjq6e3H-rLpAhXF6qQKHbTOBQYQ6AEwDnoECAoQAQ#v=onepage&q=django%20import%20whitenoise&f=false)
+
+#### Security 
+- [headers general](https://adamj.eu/tech/2019/04/10/how-to-score-a+-for-security-headers-on-your-django-website/)
+- [referrer-policy](https://django-referrer-policy.readthedocs.io/en/latest/)
+- [content-policy](https://django-csp.readthedocs.io/en/latest/configuration.html)
+- [conetent-policy detail](https://stackoverflow.com/questions/31635692/django-content-security-policy-directive)
+- [feature-policy](https://pypi.org/project/django-feature-policy/) 
+- [tester](https://securityheaders.com/)
