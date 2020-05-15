@@ -17,7 +17,7 @@ Toolbox-app website : https://toolbox-app.herokuapp.com
 - [X] Frontend prototype
 - [X] API 
 - [x] Testing
-- [ ] Security 
+- [x] Security 
 
 ## Authors
 
