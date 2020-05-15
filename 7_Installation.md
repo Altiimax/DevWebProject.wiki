@@ -5,7 +5,7 @@
 - [In development](#in-development)
   - [Files](#files)
   - [Database](#database)
-    - [Fresh installation](#fresh-installation)
+    - [Fresh installation (not recommended)](#fresh-installation-not-recommended)
     - [Setup from file (recommended)](#setup-from-file-recommended)
   - [Back end](#back-end)
     - [First installation](#first-installation)
@@ -21,7 +21,7 @@
 Our website has been published using a web-hosting service called "Heroku".
 The following explanation is therefor only applicable for Heroku!
 
-0. Make sure that you have created the database on a server and that you have the correct login information. (see In Dev-section for DB installation)
+0. Make sure that you have created the database on a server and that you have the correct login information. (see __In development__ section for DB installation)
 1. Create Heroku account [Heroku](https://id.heroku.com/login)
 2. Create Heroku app & install heroku CLI
     > :warning: The app-name will be part of your website URL !
@@ -34,7 +34,7 @@ The following explanation is therefor only applicable for Heroku!
     ```bash
     git clone https://github.com/Altiimax/DevWebProject.git
     ```
-5. Move and/or delete the files and directories to obtain the following directory structure : (:warning: you MUST respect this structure !)
+5. Move and/or delete the files and directories to obtain the following directory structure :
     ```bash
     .
     ├── .git
@@ -52,7 +52,8 @@ The following explanation is therefor only applicable for Heroku!
     ├── toolbox_app/
     └── toolsImgs/
     ```
-6. Delete the .git file, initiate a new git repository and link to heroku's remote repository.
+    > :warning: you MUST respect this structure !
+6. Delete the .git file, initiate a new git repository and link it to heroku's remote repository.
     ```bash
     rm -rf .git
     git init
@@ -75,7 +76,18 @@ The following explanation is therefor only applicable for Heroku!
     
     ...
    ``` 
-9. Open __src/prod.json__ and change `"inDev": true`to `"inDev": false`
+9. Open __src/prod.json__ and change 
+    ```json 
+    {
+        "inDev": true
+    }
+    ``` 
+    to 
+    ```json
+    {
+        "inDev": false
+    }
+    ```
 10. Run the following commands and check for any errors. 
     ```bash
     git add -A
@@ -125,7 +137,7 @@ Once the repository is cloned or extracted you should have a file-structure simi
 :warning: If you don't have the following file structure, please contact one of the project contributors. 
 
 ## Database 
-### Fresh installation
+### Fresh installation (not recommended)
 :warning: You must have postgreSQL installed. 
 
 1. Start your postgreSQL server.
@@ -187,17 +199,32 @@ Once the repository is cloned or extracted you should have a file-structure simi
     python3 manage.py makemigrations
     python3 manage.py migrate
     ```
+:warning: Don't forget to change the IP address of the database in the Django settings.py file !  
 
 ### Setup from file (recommended)
-// TODO 
-https://postgresapp.com/documentation/migrating-data.html
-```bash
-DB
-├── data
-│   ├── data.sql
-│   ├── postgresapp.sql.gz
-│   └── tables.sql
-```
+1. Copy the folder `../DB/docker/Linux/ ` to the server on which you want to install our database.
+2. Make sure you have [docker](https://www.docker.com/) installed on the server.
+3. Navigate into the `Linux` folder.
+    ```bash
+    cd ../Linux/
+    ```
+4. Run docker-compose to create and start the pre-configured database.
+    ```bash
+    docker-compose up -d
+    # if your docker container isn't started, run "docker-compose up" to view the logs
+    ```
+5. Enter the docker container and change the root password of postgres.
+    ```bash
+    docker exec -it postgreSQL bash
+    ...
+    psql postgres
+    \password
+    # follow the instructions on cli
+    \q
+    ```
+6. Your database is up and running on your server!
+
+:warning: Don't forget to change the IP address of the database in the Django settings.py file !  
 
 ## Back end 
 ### First installation 
