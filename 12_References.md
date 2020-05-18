@@ -41,6 +41,7 @@
 - [Create Sign-In/ Sign-Up form](https://www.youtube.com/watch?v=56E8b9prPTs)
 - [Routing in React](https://serverless-stack.com/chapters/handle-routes-with-react-router.html)
 - [Password encryption](https://www.npmjs.com/package/bcrypt)
+- [slideshow](https://www.w3schools.com/howto/howto_js_slideshow.asp)
 
 ### Benchmark 
 

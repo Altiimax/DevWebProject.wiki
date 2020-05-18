@@ -98,7 +98,7 @@ The web-application is also coherent with the times we live in, where over-consu
    > This US is detailed at the end of this document. [go to detail](#V.1-__#P1__)
 2. __#P2__ As a visitor you can search for a tool near a location you entered to find a group that contains that tool.
    > This US is detailed at the end of this document. [go to detail](#V.2-__#P2__)
-3. __#P13__ As a visitor you can consult a list or a heat-map of all public groups to find a group in your area. 
+3. __#P14__ As a visitor you can consult a list or a heat-map of all public groups to find a group in your area. 
 
 
  
@@ -109,29 +109,29 @@ The web-application is also coherent with the times we live in, where over-consu
    > This US is detailed at the end of this document. [go to detail](#M.3-__#P4__)
 4. __#P5__ As a member you can create a new group (either public or private) to help increase the community and fullfil your needs.
 5. __#P6__ As a member you can ask to join a public group to be part of the said group.
-6. __#P12__ As a member you can accept or deny an invitation to join a public or private group. 
+6. __#P13__ As a member you can accept or deny an invitation to join a public or private group. 
 
 
 
 #### GroupMember (GM)
 1. __#P/__ As a groupMember you can do everything a Member can do.
-2. __#P7__ As a groupMember you can consult the specification of a tool and contact the owner by email.
-4. __#P14__ As a groupMember you can narrow the search to be more precise with multiple filters such as:
+2. __#P7__ As a groupMember you can consult the groups you are in to have an overview of said groups.
+3. __#P9__ As a groupMember you can consult the specification of a tool and contact the owner by email.
+4. __#P15__ As a groupMember you can narrow the search to be more precise with multiple filters such as:
    1. A particular group 
    2. Distance from position
    3. Availability
    4. Lender's rating
    5. (Price) 
-5. __#P15__ As a groupMember you can consult the groups you are in to have an overview of said groups.
-6. __#P16__ As a groupMember you can suggest a new groupMember to the GroupAdmin to help him populate the group with interested people. 
+5. __#P16__ As a groupMember you can suggest a new groupMember to the GroupAdmin to help him populate the group with interested people. 
 
 ##### Lender (GML)
 > Is a GroupMember that lends a tool to a borrower.
-1. __#P8__ As a lender you can add one of your tools to a specific group and specify :
+1. __#P8__ As a lender you can add one of your tools to a specific group and optionally specify :
    1. the maximum duration of the lease 
    2. extra borrow conditions 
    3. (the price/day) 
-2. __#P9__ As a lender you can rate/write a review on the Borrower to help others in the making of an opinion on a borrower. 
+2. __#P10__ As a lender you can rate/write a review on the Borrower to help others in the making of an opinion on a borrower. 
  
 ##### Borrower (GMB)
 > Is a GroupMember who lends a tool from a Lender. 
@@ -143,7 +143,7 @@ The web-application is also coherent with the times we live in, where over-consu
 
 #### GroupAdmin (GA)
 1. __#P/__ As a groupAdmin you can do everything a GroupMember can do.
-2. __#P11__ As a groupAdmin you can accept/deny join requests from Members/GroupMembers to wisely populate the group.
+2. __#P12__ As a groupAdmin you can accept/deny join requests from Members/GroupMembers to wisely populate the group.
 3. __#P17__ As a groupAdmin you can accept/deny a GroupMember suggestion to wisely populate the group.
 4. __#P18__ As a groupAdmin you can ban people from the group (under certain conditions) to prevent bad borrowers or lenders to stay in the group. 
 
