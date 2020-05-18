@@ -76,8 +76,7 @@ The following explanation is therefor only applicable for Heroku!
     
     ...
    ``` 
-9. :heavy_exclamation_mark: Open __settings/urls.py__ and uncomment the marked lines for production.
-10. :heavy_exclamation_mark: Open __src/prod.json__ and change 
+9.  :heavy_exclamation_mark: Open __src/prod.json__ and change 
     ```json 
     {
         "inDev": true
@@ -89,13 +88,13 @@ The following explanation is therefor only applicable for Heroku!
         "inDev": false
     }
     ```
-11. Run the following commands and check for any errors. 
+10. Run the following commands and check for any errors. 
     ```bash
     git add -A
     git commit -m "your commit information"
     git push heroku master
     ```
-12. Your website is online at https://`your-app-name`.herokuapp.com
+11. Your website is online at https://`your-app-name`.herokuapp.com
 
 # In development 
 ## Files
