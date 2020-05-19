@@ -18,6 +18,7 @@ Here is a brief list of the most important phone calls and meetings :
 * 02/03/2020 - Email : General information Questions 
 * 24/03/2020 - Email : Question about the looks & feels of the website
 * 04/04/2020 - Call : de-briefing on what is already done 
+* 16/05/2020 - Face-time Call : feedback on the deployed website
 
 ## Group collaboration 
 
