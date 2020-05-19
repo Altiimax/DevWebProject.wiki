@@ -287,4 +287,4 @@ To retrieve data or manipulate the database, use the following API : [TOOLBOX AP
 ### Profile page flow chart
 > Use the zoom option of your browser to have a detailed view!
 
-![flowchart](./img/Profile_flowchart.png)
+![flowchart](./img/Profile_flowchartV2.png)
