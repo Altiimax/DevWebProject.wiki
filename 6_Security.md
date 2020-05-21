@@ -15,6 +15,7 @@
   
 ## Security Analysis overview 
 Before we get into a more detailed explanation of what we did to improve the security of our website, here is a quick summary of a security analysis made on : https://securityheaders.com.
+
 ![security_summary](./img/secu_summary.png)
 
 ## Security Implementation

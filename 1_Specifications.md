@@ -174,22 +174,16 @@ To retrieve data or manipulate the database, use the following API : [TOOLBOX AP
     * password confirmation : char (required)
   
 * __I have to complete the from__
-  * If and when the "alias" field is being completed, a check should be started to :
-    * check the uniqueness of the alias against all other aliases present in the "Persons" table in the database.
-      * if the alias is already taken : 
+  * When the "email" field is being completed, a check should be started to :
+    * check the validity of the email address
+      * if the email is not valid :
         * a side-note should explain the raison 
       * else
         * /
+        * 
   * When the "birthdate" field is being completed, a check should be started to :
     * check that the user is at least 18 y/o.
       * if the birthdate is not valid :
-        * a side-note should explain the raison 
-      * else
-        * /
-  * When the "email" field is being completed, a check should be started to :
-    * check the validity of the email address
-    * check the uniqueness of the email against all other emails present in the "Persons" table in the database. 
-      * if the email is not valid :
         * a side-note should explain the raison 
       * else
         * /
@@ -205,14 +199,22 @@ To retrieve data or manipulate the database, use the following API : [TOOLBOX AP
         * a side-note should explain the raison 
       * else
         * / 
-  
-  > a check should be started at each input of the user (except on birthdate)
 
-* __I have to click on the confirm button__
-  * If all fields are valid 
+  __Field validation after submit__ 
+    * if the email is already used:
+      * a side-note should explain the raison 
+    * else
+      * /
+    * if the alias is already taken : 
+      * a side-note should explain the raison 
+    * else
+      * /
+
+* __I have to click on the "Sign-up" button__
+  * If all fields are valid (see _field validation_)
     * The form should be recovered and a post request should be made to input all the data to the "Persons" table in the database. 
     * The popup-window is closed. 
-    * The new member should receive a confirmation email.
+    * The new member should receive a confirmation email. (optional)
     * The new member (former visitor) is immediately logged-in and is redirected to the web-site homepage.
   * else 
     * /
@@ -239,8 +241,7 @@ To retrieve data or manipulate the database, use the following API : [TOOLBOX AP
 * __I can click on a group to show more details__
   * A small popup should display the following information :
     * the group's name
-    * the group's location
-    * the total amount of members 
+    * the group's location 
     * all the tools it contains
     * A "JOIN" button (will not work if the user is a visitor!)
     -> all these items should be retrieved using the api
@@ -258,16 +259,16 @@ To retrieve data or manipulate the database, use the following API : [TOOLBOX AP
   * This operation brings up a popup with a from containing the following fields 
     * Tool name : char(30) (required)
     * Tool description : text (optional)
-    * Tool price : decimal(8,2) (required)
+    * Tool price / day : decimal(8,2) (required)
     * 5 image place holders (Minimum 1 image required)
 
 * __I have to complete the from__
   * The price must be between 0.00 and 999999,99 
   * The user has 2 possibilities to add an image :
-    * drag and drop into the popup
     * click on a "+" and search through it's system file-explorer
+    * drag and drop into the popup (optional)
 
-* __I have to click on the confirm button__
+* __I have to click on the "Add tool" button__
   * If all fields are valid 
     1. The "Tool name" field, the "Tool description" field and the "Tool price" field  should be recovered from the form. The "Id_Person" (PK) of the current user should also be retrieved. All this data should be sent with a post request to the "Tools" table in the database. 
     2. All the images should be send with a post request to the "ToolImages" table in the database.
