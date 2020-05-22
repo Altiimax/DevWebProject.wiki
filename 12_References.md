@@ -35,6 +35,7 @@
 - [Routing in React](https://serverless-stack.com/chapters/handle-routes-with-react-router.html)
 - [Password encryption](https://www.npmjs.com/package/bcrypt)
 - [slideshow](https://www.w3schools.com/howto/howto_js_slideshow.asp)
+- [search typeAhead](https://github.com/ericgio/react-bootstrap-typeahead )
 
 ## Deployement Heroku
 - [ django-react-heroku tutorial](https://www.youtube.com/watch?v=r0ECufCyyyw)
