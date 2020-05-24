@@ -150,7 +150,8 @@ To prevent any connection over HTTP we added `Script-Transport-Policy` (STP) tha
 
 ### Referrer-Policy
 __What / why ?__  <br>
-//TODO
+" Referrer-Policy is a security header that can (and should) be included on communication from your website’s server to a client. The Referrer-Policy tells the web-browser how to handle referrer information that is sent to websites when a user clicks a link that leads to another page or website. "
+(source: [Black Hills Information Security](https://www.blackhillsinfosec.com/fix-missing-referrer-policy-website/))
 
 __Implementation__ <br>
 Since we don't have any links to another website in our website we simply don't provide a `Referrer-Policy` header for our website. To implement this in Django we had to use an specific Django module named `django_referrer_policy.middleware.ReferrerPolicyMiddleware`. This allows us to set the referrer policy as follows :  
@@ -175,8 +176,18 @@ __What / why ?__ <br>
 " The HTTP Content-Security-Policy response header allows web site administrators to control resources the user agent is allowed to load for a given page. With a few exceptions, policies mostly involve specifying server origins and script endpoints. This helps guard against cross-site scripting attacks (XSS). " (source: [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy))
 
 __Implementation__ <br>
-//TODO 
+To implement CSP we started by setting the default csp rule to `none` which prohibits everything. We then browsed our website and looked at the console's output for any SCP errors. We took note of every error and updated our csp settings accordingly to allow each of the banned contents. 
 
+We finally ended up with the following configuration : 
+```py
+CSP_DEFAULT_SRC = ("'none'")  
+CSP_CONNECT_SRC = ("'self'",'109.128.245.26:5432')  # ! change this IP with the ip address or url of your database 
+CSP_STYLE_SRC = ("'self'","'unsafe-inline'",'fonts.googleapis.com','maxcdn.bootstrapcdn.com')
+CSP_SCRIPT_SRC = ("'self'","'unsafe-inline'",'maps.googleapis.com')
+CSP_FONT_SRC = ("'self'","'unsafe-inline'",'fonts.gstatic.com')
+CSP_IMG_SRC = ("'self'","'unsafe-inline'",'data:','blob:','maps.googleapis.com','maps.gstatic.com')
+CSP_MANIFEST_SRC = ("'self'","'unsafe-inline'",'toolbox-app.herokuapp.com')
+```
 
 ### X-Frame-Options & X-Content-Type-Options
 __What / why ?__ 
@@ -187,6 +198,6 @@ __What / why ?__
  - X-Content-Type-Policy
     " The X-Content-Type-Options response HTTP header is a marker used by the server to indicate that the MIME types advertised in the Content-Type headers should not be changed and be followed. This is a way to opt out of MIME type sniffing, or, in other words, to say that the MIME types are deliberately configured. " (source: [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options)) 
     <br>
-    
+
 __Implementation__ <br>
 We didn't configure anything, the default configuration is sufficient. 
