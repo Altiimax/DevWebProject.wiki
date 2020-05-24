@@ -187,5 +187,6 @@ __What / why ?__
  - X-Content-Type-Policy
     " The X-Content-Type-Options response HTTP header is a marker used by the server to indicate that the MIME types advertised in the Content-Type headers should not be changed and be followed. This is a way to opt out of MIME type sniffing, or, in other words, to say that the MIME types are deliberately configured. " (source: [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options)) 
     <br>
+    
 __Implementation__ <br>
 We didn't configure anything, the default configuration is sufficient. 
