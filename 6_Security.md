@@ -23,7 +23,7 @@ Before we get into a more detailed explanation of what we did to improve the sec
 ## Security Implementation
 
 ### Data access Protection
-__What / why ?__
+__What / why ?__ <br>
 Not all our API-endpoints should be accessible for anyone. An un-registered user should for example not be able to make a `get` request of all users in the database or a `post` request for a tool. 
 Some endpoints however should be accessible for anyone such as :
 - sign-up (post request of user)
@@ -33,7 +33,7 @@ Some endpoints however should be accessible for anyone such as :
 
 Other API-endpoints should only be accessible by admin such as the `get` all users of the database! 
 
-__Implementation__
+__Implementation__ 
 
 ##### Admin
 The admin user has a specific username and password which should be sent with a `basic-auth` authorization header with the api-request. 
@@ -105,12 +105,12 @@ def login(self, request, *args, **kwargs):
 ### Sensitive Data Protection
 
 #### Sensitive-Data encryption
-__What / why ?__ 
+__What / why ?__  <br>
 Sensitive data such as passwords should never be stored in "clear" in a database. In case the database gets compromised (unwanted access by malicious people, leak, ...) anyone in possession of it could access all user accounts! Even worse, if the user has used the same password on other services (Facebook, Paypal, ...) these would also be compromised! 
 
 Therefore, all sensitive data should be encrypted with a strong hash function! 
 
-__Implementation__
+__Implementation__ <br>
 To encrypt our sensitive data we used [bcrypt](https://www.npmjs.com/package/bcryptjs) which is an up-to-date hashing library that provides a simple way to include `salt` in the encryption. ([what is `salt`?](https://stackoverflow.com/questions/25586073/bcrypt-what-is-meant-salt-and-cost))
 
 Upon creation of a user we immediately encrypt the received password before putting it into the database :
@@ -134,10 +134,10 @@ if queryset:
 ```
 
 #### HTTPS & Script-Transport-Policy
-__What / why ?__ 
+__What / why ?__ <br>
 A website accessible with HTTP is a vulnerable website since everything that is sent to and from the server is sent in clear! We therefore only permit HTTPS connections and force-redirect HTTP connections to HTTPS. 
 
-__Implementation__ 
+__Implementation__ <br>
 To implement this we used the default `Django SecurityMiddleware` which provides the following options : 
 ```py
 SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https') #Authorize only HTTPS
@@ -149,20 +149,20 @@ To prevent any connection over HTTP we added `Script-Transport-Policy` (STP) tha
 > Note : the ssl certificate is delivered with Heroku (our deployment service)
 
 ### Referrer-Policy
-__What / why ?__ 
+__What / why ?__  <br>
+//TODO
 
-
-__Implementation__
+__Implementation__ <br>
 Since we don't have any links to another website in our website we simply don't provide a `Referrer-Policy` header for our website. To implement this in Django we had to use an specific Django module named `django_referrer_policy.middleware.ReferrerPolicyMiddleware`. This allows us to set the referrer policy as follows :  
 ```py
 REFERRER_POLICY = 'no-referrer' 
 ```
 
 ### Feature-Policy 
-__What / why ?__ 
+__What / why ?__ <br>
 " The HTTP Feature-Policy header provides a mechanism to allow and deny the use of browser features in its own frame, and in content within any iframe elements in the document. " (source: [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Feature-Policy))
 
-__Implementation__
+__Implementation__<br>
 In our case the only element that wants to have access to a special feature is the map. At this stage of the developement we don't need it to have access to the position of the client so we disabled the `geolocation` directive :
 ```py
 FEATURE_POLICY = {
@@ -171,10 +171,10 @@ FEATURE_POLICY = {
 ```
 
 ### Content-Security-Policy (CSP)
-__What / why ?__ 
+__What / why ?__ <br>
 " The HTTP Content-Security-Policy response header allows web site administrators to control resources the user agent is allowed to load for a given page. With a few exceptions, policies mostly involve specifying server origins and script endpoints. This helps guard against cross-site scripting attacks (XSS). " (source: [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy))
 
-__Implementation__ 
+__Implementation__ <br>
 //TODO 
 
 
@@ -185,6 +185,6 @@ __What / why ?__
 <br>
  - X-Content-Type-Policy
     " The X-Content-Type-Options response HTTP header is a marker used by the server to indicate that the MIME types advertised in the Content-Type headers should not be changed and be followed. This is a way to opt out of MIME type sniffing, or, in other words, to say that the MIME types are deliberately configured. " (source: [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options))
-
-__Implementation__ 
+<br>
+__Implementation__ <br>
 We didn't configure anything, the default configuration is sufficient. 
