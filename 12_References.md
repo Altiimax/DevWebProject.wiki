@@ -16,6 +16,7 @@
 - [JWT](https://medium.com/@dakota.lillie/django-react-jwt-authentication-5015ee00ef9a)
 - [JWT2](https://dev.to/lewiskori/user-registration-and-authorization-on-a-django-api-with-djoser-and-json-web-tokens-4kc7)
 - [JWT3](https://stackoverflow.com/questions/41623751/token-creation-with-rest-framework-jwt)
+- [JWT4 permission](https://stackoverflow.com/questions/19773869/django-rest-framework-separate-permissions-per-methods)
 - [JWT-explained](https://www.youtube.com/watch?v=7Q17ubqLfaM)
 - [Testing ViewSets](https://stackoverflow.com/questions/48434485/specifying-basic-authentication-credentials-for-a-django-rest-framework-api-clie)
 
