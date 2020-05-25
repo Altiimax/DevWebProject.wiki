@@ -13,7 +13,7 @@ So overall, I really did enjoy working on this project and seeing the website gr
 
 Nevertheless here are some points I would like to mention to improve the overall project:
 
-- __More in-depth workshops__ 
+- __More in-depth workshops__ <br>
   Instead of having workshops cover the very basics of a technology, I think it might be more productive to have a well prepared 2 hour introduction course on all of them followed by a few weeks to let the students make some research, test them out and choose the ones they will work with. Once the technologies are chosen, organise real workshops that cover more in-depth aspects of the technology in regarding to what we will have to use during our project (user-management, api views, testing, ...). <br>
    
 - __Importance of Security__
