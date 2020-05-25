@@ -45,7 +45,6 @@ Nevertheless here are some points I would like to mention to improve the overall
     - what is the size of the database needed (how many tables) and what is it's complexity ?
     - how many api endpoints are needed ? 
     - based on what the students know, what is the complexity of each user-story ? 
-<br>
   
 - __Project time consuming__
   I dont think it's normal we had to spend more than 350h (not including the workshops and hours of research here and there !) as a group for a project. This causes us to let down some other courses which is in my opinion not supposed to happen. What might be the cause ? I don't have a definite answer but here are a few questions :
