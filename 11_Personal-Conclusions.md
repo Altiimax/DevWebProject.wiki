@@ -16,29 +16,29 @@ Nevertheless here are some points I would like to mention to improve the overall
 - __More in-depth workshops__ <br>
   Instead of having workshops cover the very basics of a technology, I think it might be more productive to have a well prepared 2 hour introduction course on all of them followed by a few weeks to let the students make some research, test them out and choose the ones they will work with. Once the technologies are chosen, organise real workshops that cover more in-depth aspects of the technology in regarding to what we will have to use during our project (user-management, api views, testing, ...). <br>
    
-- __Importance of Security__
+- __Importance of Security__ <br>
   The course on security should be more important since it's a big aspect of the project and a very up-to-date topic. In addition to the theory a TP could come in handy to make the students realize how important it is. A good platform might be something like [tryHackMe.com](https://tryhackme.com). <br>
 
-- __Coaching pressure to deliver__
+- __Coaching pressure to deliver__ <br>
   The pressure of having to deliver specific items for coaching makes us neglect some aspects during development. We sometimes had to stop learning from the documentation or tutorials to start coding to get a viable result to present at the coaching. The consequence is that we coded functional blocks that don't respect what the documentation recommends without even knowing it. Later in the project we then realise we should have done differently and this results sometimes in big challenges to make our code work with other elements built in the framework. <br>
 
-- __Coaching organization__
+- __Coaching organization__ <br>
   Coachings should be better organized. There was usually a lot of delay which can happen from time to time but not every time! We all have a lot of work for shool and have other activities (student-work, business-work, sports,... ) that require a good planning. It was very difficult for us to organize our days when we didn't know how much time we had to wait for our coaching. 
   To solve this problem, coachings could by default be longer ( 45min instead of 15 for example). <br>
 
-- __Coaches assignation__
+- __Coaches assignation__ <br>
   Coaches should be assigned after the groups have chosen their technologies. I think it's better for the group and for the coach him/her-self that the coach has enough background in the different technologies the group is using. The coach can then more easily help his students when they have a specific question and the students don't have to ask another coach which is already busy with his own groups and has no idea of our project. <br>
   
-- __Coaching motivation__
+- __Coaching motivation__ <br>
   Coachings should be more encouraging especially if the group works hard. Even though we worked hard and managed somehow to keep up with the deadlines, after a coaching we often had the feeling of not doing enough work or bad work. This is because we usually were told during the coaching that this or that is not complete, that there are better ways of doing that and so on. Being a project that is mainly self-learning, having more negative than positive feedback is not helpful even more if what we did is not especially wrong! <br>
   
-- __Coaching User-Stories__
+- __Coaching User-Stories__ <br>
   Coachings about the User-Stories should be a more in-depth analyses of the user-stories. User-stories are the root of the project. Badly designed, too big or not detailed enough user-stories will have a big impact on the development and therefore should be corrected before we even start coding. <br>
   
-- __Quotation-chart__
+- __Quotation-chart__ <br>
   In my opinion, the quotation-chart is based too much on the actual results and not on the progress. I also think it's not reasonable that we can lose more than 70 points (40 if we omit some high-value negative points which are there to force us to use/do certain things) and gain maximum 17 points. Both these elements leads to a feeling of : "if we managed to fullfil the needs of our customer and everything is OK, we get between 10 or 12 /20". This of course is not very motivating especially for such a big project. <br>
   
-- __Project complexity__
+- __Project complexity__ <br>
   Project complexity is very difficult for us to measure since we are not masters in web-development and are novice to the technologies. Each project should therefore be discussed beforehand with a teacher and properly evaluated or modified to have a ± common complexity level accros all projects.
   A project complexity could for example be evaluated on the following points : 
     - how many US should be implemented to obtain a basic working website ?
@@ -46,7 +46,7 @@ Nevertheless here are some points I would like to mention to improve the overall
     - how many api endpoints are needed ? 
     - based on what the students know, what is the complexity of each user-story ? 
   
-- __Project time consuming__
+- __Project time consuming__ <br>
   I dont think it's normal we had to spend more than 350h (not including the workshops and hours of research here and there !) as a group for a project. This causes us to let down some other courses which is in my opinion not supposed to happen. What might be the cause ? I don't have a definite answer but here are a few questions :
   - Is there too much to do ? Too much asked ?
   - Is self-learning all technologies time-effective ? 
