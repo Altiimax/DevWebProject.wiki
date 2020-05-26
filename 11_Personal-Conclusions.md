@@ -55,17 +55,19 @@ Tank you for the supervision of this project!
 ## Allan Fontaine
 
 ## Kévin Vandenede
-My overall feelings towards this project are relatively positive. I had never been part of such a task and I'm happy of the result we're able to show towards the end of it. 
-
-I learned a lot more than I would have expected before starting it, especially in the matters of frameworks, security or even smaller topics like CSS. 
-
-Group wise I could not wish for a better group to be part of. We very quickly managed to split the work between us depending on confort and willingness of working into a certain topic. We never had any big issues towards each other and always managed to find a practical way to keep going forward in the project as a team. 
-
-The biggest "dark zone" for me during this project was the feeling of left alone I felt during it all aswell as being generally lost in terms of what to do exactly. The general guidelines were rather unclear to me and were not adapted to each individual project as it should be in my honest opinion. I personnaly feel like we worked a whole lot more on certain part of our website than most groups probably did and it won't show in the cotation marks which I find quite frustrating. 
+- __Personnal View__ <br>
+My overall feelings towards this project are relatively positive. I had never been part of such a task and I'm happy of the result we're able to show towards the end of it. <br><br>
+I learned a lot more than I would have expected before starting it, especially in the matters of frameworks, security or even smaller topics like CSS. <br><br>
+Group wise I could not wish for a better group to be part of. We very quickly managed to split the work between us depending on confort and willingness of working into a certain topic. We never had any big issues towards each other and always managed to find a practical way to keep going forward in the project as a team. <br><br>
+The biggest "dark zone" for me during this project was the feeling of left alone I felt during it all aswell as being generally lost in terms of what to do exactly. The general guidelines were rather unclear to me and were not adapted to each individual project as it should be in my honest opinion. I personnaly feel like we worked a whole lot more on certain part of our website than most groups probably did and it won't show in the cotation marks which I find quite frustrating. <br>
 It was also very hard for us to determine where and when to "stop" with our expectations for the project as we never did one of this scale before. We clearly saw too big and thus we couldn't finish our work but we would have liked our teachers to guide us and tell us that we were aiming too high. 
 
+- __Feedback__ <br>
 In terms of the improvements that can be made to this entire project and how it works internally, I generally agree with what Martin said and don't really feel the need to repeat it once more. 
 I would just like to add that a better handling of the frameworks related workshops would be very beneificial to this project as a whole as it is a very important part of it and it is really easy to get lost in them if you don't know where to start or how to hanlde them correctly from the start.
 
+- __Conclusion__ <br>
+As a last word, I definitely learned alot from this project and don't regret anything of it. It is all experience that will eventually be useful to me in my future working career in one way or another and I really enjoyed the "reality" of this project with the client-sided view and the various implications that a real-life client would have on the development of such a project. <br><br>
+Thank you to the teachers and to my group partners for the massive amount of work provided for this website to be the way it is as of this day.
 
 
