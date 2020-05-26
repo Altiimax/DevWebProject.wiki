@@ -52,7 +52,6 @@ In any case these points are meant to be constructive in order to improve the de
 
 Tank you for the supervision of this project! 
 
-## Allan Fontaine
 
 ## Kévin Vandenede
 - __Personnal View__ <br>
@@ -64,10 +63,50 @@ It was also very hard for us to determine where and when to "stop" with our expe
 
 - __Feedback__ <br>
 In terms of the improvements that can be made to this entire project and how it works internally, I generally agree with what Martin said and don't really feel the need to repeat it once more. 
-I would just like to add that a better handling of the frameworks related workshops would be very beneificial to this project as a whole as it is a very important part of it and it is really easy to get lost in them if you don't know where to start or how to hanlde them correctly from the start.
+I would just like to add that a better handling of the frameworks related workshops would be very beneficial to this project as a whole as it is a very important part of it and it is really easy to get lost in them if you don't know where to start or how to hanlde them correctly from the start.
 
 - __Conclusion__ <br>
 As a last word, I definitely learned alot from this project and don't regret anything of it. It is all experience that will eventually be useful to me in my future working career in one way or another and I really enjoyed the "reality" of this project with the client-sided view and the various implications that a real-life client would have on the development of such a project. <br><br>
 Thank you to the teachers and to my group partners for the massive amount of work provided for this website to be the way it is as of this day.
 
 
+## Allan Fontaine
+
+- __General feelings__<br>
+
+Having a project that try to reflect the reality in the production was really interresting, at least at first sight. I may be the only one in this group that feel this way, but this project wasn't such a great experience for me. 
+I did enjoy the coding and seeing the project growing from nothing to be what it is now, but having to learn all by ourself is not what I expect when I pay for a minerval and teaching lessons. And I did loose a lot my interest in web developement when it was one of my favorite aspect of computer science at the beginning.
+
+I don't have much free time to start with so adding on top of that three project, including 2 hardly time consuming, having to learn from scratch a new framework with a completely different way to code, whitout the possibility to ask question about it to the teacher was really exhausting. I've had to sacrifice other lessons to make it possible for me to keep with the project, something I shouldn't have to do in my opinion. 
+
+Another point that is not related directly to the way this course was done but that was also a lot time consuming for me is the fact that I had to work on my student job for three days a week at night (22h-6h) to pay for new pcs since both my desktop and my laptop have decided to stop working (loosing in the process a lot of work that had to be made again) and since my demand to have a financial help from EPHEC as been refused. Sacrificing by the way a lot of sleep, making me less effective. In top of that, I had to act as the representative for all of the 2TI for the quaratine, role that was also time consuming. 
+
+Nevertheless, I did appreciate some aspects of this project. 
+First one and not the least, my group. I'm really glad to have been working with them since their moral and technical support was really needed. They both are a pleasure to work with and the group had a super cohesion even if my schedule wasn't the same as theirs.
+Secondly, I enjoyed learning a good amount of thing, at least in the front-end part of the project. I did had a lot of difficulties to work with React framework since has I said earlier, the way React is used is completly different from what I already knew. 
+Finally, I've also learned a lot about web developement in the way it's used and the way you must think it before beginning to code. There is a lot of work to do before even starting to code and having a direction to follow is important to make it simple and loose less time in the process of coding (a part of debugging).
+
+- __Improvements of the course__<br>
+
+Since it is the first time that this course is done, there is some pro's and con's that need to be discussed and I think our feedback may be useful for you.
+Martin Michotte as described most of them in his personnal conclusion so I'll not repeat what he said, since I agree with all of it, but I'll add to it what I think need to be improved.
+
+__Coaching pressure to deliver may be counterproductive__<br>
+The coaching doesn't suit well the way we had to work to create our web application. I think it'll be more interesting to have at the beginning, alongside with the new kind of workshop Martin talked about, one or 2 coaching only there to see if we know how to use the front-end framework chosen and the back-end one. In that way, it'll be more efficient for us, since we'll begin with a better understanding of the code and a cleaner environement to work in. We did a lot of refactoring and when it's usefull in some case, doing it a lot each time to make sure something work the way it was intended by the framework is a loose of time to work on other features. 
+
+__Coaching organization may be improved__ <br>
+I'll add that maybe if the coaching has clear step to what topic should be shown, it'll be simplier to do them and make the coaching less longer. By clear step I mean an order in which the topic will be approached, like for instance in the coaching testing : 1)back-end test tech choice why? 2)back-end test implementation 3) back-end test coverage, 4) front-end test tech choice why? , ........ 
+And keeping with this order, group will be more able to prepare before the coaching. And finishing by the end by questions-answer with the teacher, since the coaching is normally there for that.
+I think 30 min to 45 min is the perfect range for coachings / group. It's better to be in advance than to late.
+
+__Coaching motivation__ <br>
+As said, our feelings was nearly all the times that we hadn't done enough and it's frustrating when you're giving your best at something we're new at. We've never done web development in this way and with that amount of work so positive feedback would have helped us keep the moral up (hopefully we had a good group)!
+
+__Quotation-chart__ <br>
+The quotation as raised a good amount of question in all of the groups. It's indeed judged as not really demonstrative of what has been done and what amount of work was invested. I think a better idea will be to have 10/20 for a project that respect principales user-stories (3 or 4) and the main purpose of the project, 10 neutral point that are just what is intended to be done (for example : testing, good specifications, ...) with a bit of bonus and malus point (nearly the same amount whit the big malus yet in the quotation-chart).
+
+__Project time consuming__ <br>
+I'll not come-back to this point since I already talked about it in my general feelings, but indeed more than 350 hours (380 at the moment I write those lines) is way to much investment since we have other big project and courses. I think that having the Covid19 and having for some at least, more time to spend on the project since we're at home was mandatory this year to be able to keep with the amount of work. Since quarantine will not be a thing for next years (at least I hope not), trying to reduce complexity like said by Martin is mandatory to let people have time to work on other project and also a bit of free time, because it's needed to clear our mind!
+
+- __Conclusion__ <br>
+In conclusion I'm proud to what we've done even if it isn't finished yet and proud to have been part of a nice and cooperative group. And I think the feedback of students must be taken into account to make a better overall.
