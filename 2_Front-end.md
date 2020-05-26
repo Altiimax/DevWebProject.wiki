@@ -13,7 +13,7 @@
 
 ### What strategy for our web app?
 Throughout our courses of web development, we've seen three ways of designing the architecture of a web application : 
-* Using a thin-client (th calculation load is on the server side (also known as fat-server)).
+* Using a thin-client (the calculation load is on the server side (also known as fat-server)).
 * Using a fat-client (the calculation load is on the client-side (also known as thin-server)).
 * Split the load between both server and client.
 
