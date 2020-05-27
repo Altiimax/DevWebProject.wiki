@@ -21,6 +21,3 @@ Here is a brief list of the most important phone calls and meetings :
 * 16/05/2020 - Face-time Call : feedback on the deployed website
 
 ## Group collaboration 
-
-Clockify charts
-[chart1](https://github.com/Altiimax/DevWebProject/wiki/img/pdfTest.pdf)
