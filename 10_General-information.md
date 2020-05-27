@@ -21,3 +21,44 @@ Here is a brief list of the most important phone calls and meetings :
 * 16/05/2020 - Face-time Call : feedback on the deployed website
 
 ## Group collaboration 
+
+For the group collaboration we've used 5 tools to communicate with each other and set our priorities and goal for the application. 
+
+#### Tools used : 
+
+- __Messenger__<br>
+We've used messenger mainly to arrange ourself to do small task or give instant feedback about what was done at the moment. It's our principal way to communicate if there was a problem or if we needed to do more in depth talking to debug or plan any further our schedule. It has proven to be very usefull in situation where quick feedback were needed or to arrange meeting on Discord.
+
+- __Discord__<br>
+Discord was our principal tool to do oral communication and share screen to show advancements or to help debugging problems encountered. Furthermore, it's the tool that was chosen to be used for coaching so it was convenient for us to use the same tool for our personnal need. Discord was principally was used to make team meetings and ensure that all of the member of the group keep with the project advancement.
+
+- __GitHub__<br>
+The Git was used as a way to share our work with other and to manage (via our git branch features workflow) what each member should do. The wiki was also used for the advancements of the project since we had the user stories written there. It also helped us to see an overall advancement of the project since we're filling the informations into the wiki.
+
+ __Trello__<br>
+Trello was our main task managing application. We've separate the work to do in different lists :
+1. __Users Stories - To do__ <br>
+ Here are stored the Users stories not yet in the development but already exisisting in our specifications.
+
+2. __Users Stories - In progress__<br>
+ Here you can find the U.S. that were or are still in development.
+
+3. __Users Stories - Finished__<br>
+Here you can find all the U.S that are finished and that need no more implementation.
+
+4. __To do__<br>
+Here you can find a list of task to accomplish to advance in general aspect of the project and not necessarily U.S.
+
+5. __In progress__<br>
+Here you can find the general tasks that are or were in development.
+
+6. __Finished/Coaching__<br>
+Here you can find the tasks that were finished just before the coaching. It was usefull for us to see the advancement step by step.
+
+7. __Finished/General__<br>
+Here you can find all the tasks other than U.S that were finished.
+
+8. __Usefull links__<br>
+Here was displayed all the links to the other usefull ressources used.
+
+- __Clockify__<br>

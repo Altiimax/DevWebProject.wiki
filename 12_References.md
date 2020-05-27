@@ -55,6 +55,7 @@
 
 #### What strategy for the web app?
 - [Thin or fat client/server ?](http://blog.fhblackinc.com/thin-clients-vs-fat-clients-explained?fbclid=IwAR3sdQIPkTBYxu_CarbF9Yj12Bs8S6mGqT60KNnCcqq5rYXG3QIzgGzIwB4)
+- [Pros and con's of SPA](https://rubygarage.org/blog/single-page-app-vs-multi-page-app)
 
 #### Which programming language for back-end ?
 - [Best programming language 2019 (Python)](https://programmation.developpez.com/actu/276292/Meilleurs-langages-en-2019-selon-l-IEEE-Python-leader-pour-la-troisieme-annee-consecutive-il-s-impose-dans-tous-les-domaines-dans-lesquels-il-est-utilise-du-developpement-web-a-l-embarque/)
