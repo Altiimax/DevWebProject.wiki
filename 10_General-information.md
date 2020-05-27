@@ -22,3 +22,5 @@ Here is a brief list of the most important phone calls and meetings :
 
 ## Group collaboration 
 
+Clockify charts
+[chart1](https://github.com/Altiimax/DevWebProject/wiki/img/pdfTest.pdf)
