@@ -35,8 +35,14 @@ Discord was our principal tool to do oral communication and share screen to show
 - __GitHub__<br>
 The Git was used as a way to share our work with other and to manage (via our git branch features workflow) what each member should do. The wiki was also used for the advancements of the project since we had the user stories written there. It also helped us to see an overall advancement of the project since we're filling the informations into the wiki.
 
- __Trello__<br>
-Trello was our main task managing application. We've separate the work to do in different lists :
+- [__Trello__](https://trello.com/b/Y4rZYhcT/projet-dev-web)<br>
+Trello was our main task managing application. We've separate the work to do in different lists that are explained below. We also used inside each task that needed it a to do list with more specifics task to do.
+We also used the tag to help viewing wich topic was concerned by the task.
+
+![tagTrello](./img/tagTrello.png)
+
+__Lists :__
+
 1. __Users Stories - To do__ <br>
  Here are stored the Users stories not yet in the development but already exisisting in our specifications.
 
@@ -62,3 +68,7 @@ Here you can find all the tasks other than U.S that were finished.
 Here was displayed all the links to the other usefull ressources used.
 
 - __Clockify__<br>
+
+Clockify was our main tool to manage time and see what take us more time to try to work on it and decrease the time spent on it. Here is an overview of the clockify (you can find the pdf of the following [here]()) : 
+
+1. __Summary Repport__<br>
