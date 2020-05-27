@@ -30,3 +30,16 @@ __Test Code Coverage results made on 19/05/2020 :__
 In addition to these scripted tests, we manually tested our API while creating it using Postman. This gave us a real-time feedback and a nice visual context for each api request we made. 
 
 ## Frontend
+
+We first had the idea to work with Jest since it's a well known and used testing tool for React. Unhopefully we encountered compatibilities issues and we're not able to correct them. So we decided to keep with the embeded react-testing that was powerfull enough for our need. Unhopefully the test coverage is a bit bugged and we don't have a good one with details.
+
+__Example of a test in react__<br>
+ Below, you can find a simple test to see if a component did render like it was intended to do.
+
+![Frontend test](img/FrontTest.png)
+
+__Test coverage__<br>
+
+Here is the result of our tests in the front-end part of the application. 2 or 3 of thet failed tests are due to the fact that we use navlink and switch outside the router but it's a choice that was made by us to make the application more convenient. These others one are only due to the fact that the informations are not yet fetch from de database and so they can't be set to true (that's the expected behaviour).
+
+![Frontend coverage](img/FrontCoverage.png)
