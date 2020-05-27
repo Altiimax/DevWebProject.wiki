@@ -69,6 +69,27 @@ Here was displayed all the links to the other usefull ressources used.
 
 - __Clockify__<br>
 
-Clockify was our main tool to manage time and see what take us more time to try to work on it and decrease the time spent on it. Here is an overview of the clockify (you can find the pdf of the following [here]()) : 
+Clockify was our main tool to manage time and see what take us more time to try to work on it and decrease the time spent on it. Here is an overview of the clockify (you can find all the pdf [here](https://github.com/Altiimax/DevWebProject/tree/master/clockify%20pdfs)) : 
 
-1. __Summary Repport__<br>
+1. __Summary Repport__ [pdf](https://github.com/Altiimax/DevWebProject/blob/master/clockify%20pdfs/Clockify_General_Report.pdf)<br>
+
+![general1](./img/Clockify/Clockify_General_Report-1.png)
+![general2](./img/Clockify/Clockify_General_Report-2.png)
+
+2. __Kevin Vandenede__ [pdf](https://github.com/Altiimax/DevWebProject/blob/master/clockify%20pdfs/Clockify_KevinVandenede.pdf)<br>
+
+![kevin1](./img/Clockify/Clockify_KevinVandenede-1.png)
+![kevin2](./img/Clockify/Clockify_KevinVandenede-2.png)
+![kevin3](./img/Clockify/Clockify_KevinVandenede-3.png)
+
+3. __Allan Fontaine__ [pdf](https://github.com/Altiimax/DevWebProject/blob/master/clockify%20pdfs/Clockify_AllanFontaine.pdf)<br>
+
+![allan1](./img/Clockify/Clockify_AllanFontaine-1.png)
+![allan2](./img/Clockify/Clockify_AllanFontaine-2.png)
+![allan3](./img/Clockify/Clockify_AllanFontaine-3.png)
+
+4. __Martin Michotte__ [pdf](https://github.com/Altiimax/DevWebProject/blob/master/clockify%20pdfs/Clockify_MartinMichotte.pdf)<br> 
+
+![martin1](./img/Clockify/Clockify_MartinMichotte-1.png)
+![martin2](./img/Clockify/Clockify_MartinMichotte-2.png)
+![martin3](./img/Clockify/Clockify_MartinMichotte-3.png)
