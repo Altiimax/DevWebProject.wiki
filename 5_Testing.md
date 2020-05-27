@@ -11,7 +11,7 @@
 ### Pytest
 To perform backend tests we used a python module called __pytest__ which has a specific version for Django. 
 
-Since the (nearly) only purpose of our backend is to provide an API, we focussed our tests on the api itself. Django and pytest don't provide an easy way to design unit-tests for the api but instead they recommend some kind of integration-tests (strictly speaking these are not unit-tests since they require a running database server but they don't use the original database! Django creates a test-database which we fill with dummy data on which tests can be made. So it is kind of a mix between unit-tests and integration-tests.) 
+Since the (nearly) only purpose of our backend is to provide an API, we focussed our tests on the api itself. Django and pytest don't provide an easy way to design unit-tests for the api but instead they recommend some kind of integration-tests (strictly speaking these are not unit-tests since they require a running database server but they don't use the original database! Django creates a test-database which we fill with dummy data on which tests can be made. So it is kind of a mix between unit-tests and integration-tests.).
 
 __Example of API GET-request test on _/api/persons/_ endpoint :__
 
