@@ -25,7 +25,8 @@
 - [Coaching 8: XX/04](#coaching-8-xx04)
   - [Topics to cover](#topics-to-cover-7)
   - [Comments per topic](#comments-per-topic-7)
-
+- [Coaching X: 13/05](#coaching-X-1305)
+- [Coaching X: 20/05](#coaching-X-2005)
 ## Coaching 1: 19/02
 __Theme : Analyse__ 
 ### Topics to cover
@@ -152,7 +153,29 @@ __Theme : Testing__
 3. Need to implement end-to-end tests (aka automatized tests that simulate a client going through the website via a web browser)
 
 ## Coaching 8: XX/04
-__Theme : Securité__
+__Theme : Security__
 ### Topics to cover
 
 ### Comments per topic
+
+## Coaching X: 13/05
+__Theme : Analysing cotation chart part 1__
+
+1. Analyse : references US when needed and add them in the description of the project.
+
+2. Users Stories : Ending Addtools and Findtools (back-end link).
+
+3. Project management : smaller User stories and do graph in Clockify.
+
+4. Back-end : users rights
+
+5. Server : Put the application on a web server and add an installation guide.
+
+## Coaching X: 20/05
+__Theme : Analysing cotation chart part 2__
+
+1. Front-end : do a list of all tool that are in the database and when we click on it, see the group that posses this tool.
+
+2. Back-end : add in database the possibility to choose between per/month, per/day ... when borrowing OR delete the possibility to choose in front-end.
+
+3. Overall : add on the wiki a file with all the versions of the software used.
