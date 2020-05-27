@@ -36,10 +36,10 @@ We first had the idea to work with Jest since it's a well known and used testing
 __Example of a test in react__<br>
  Below, you can find a simple test to see if a component did render like it was intended to do.
 
-![Frontend test](img/FrontTest.png)
+![Frontend test](img/FrontTest.PNG)
 
 __Test coverage__<br>
 
 Here is the result of our tests in the front-end part of the application. 2 or 3 of thet failed tests are due to the fact that we use navlink and switch outside the router but it's a choice that was made by us to make the application more convenient. These others one are only due to the fact that the informations are not yet fetch from de database and so they can't be set to true (that's the expected behaviour).
 
-![Frontend coverage](img/FrontCoverage.png)
+![Frontend coverage](img/FrontCoverage.PNG)
